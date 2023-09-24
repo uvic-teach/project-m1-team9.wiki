@@ -1,9 +1,12 @@
 Milestone 1:
 
-* Brendon Waters - Use Case Diagram Discussion, Scaffold Wiki
-* Brendan Wadey - Use Case Diagram Discussion, Create Textual Use Cases
-* Mac Larsen - Use Case Diagram Discussion, Create Textual Use Cases
-* Albert Gorenstein - Use Case Diagram Discussion, Initial Use Case Diagram
-* Stephen Neale - Use Case Diagram Discussion, Initial Use Case Diagram
-* Josh Sheehan - Use Case Diagram Discussion, Create Textual Use Cases
-* Robbie Thomlinson - Use Case Diagram Discussion, Create Textual Use Cases
+* Brendon Waters - Use Case diagram discussion, scaffold wiki
+* Brendan Wadey - Use Case diagram discussion, create Textual Use Cases
+* Mac Larsen - Use Case diagram discussion, create Textual Use Cases, establish Google Drive document repository
+* Albert Gorenstein - Use Case diagram discussion, initial Use Case diagram
+* Stephen Neale - Use Case diagram discussion, initial Use Case diagram, create team Discord server
+* Josh Sheehan - Use Case diagram discussion, create Textual Use Cases
+* Robbie Thomlinson - Use Case diagram discussion, create Textual Use Cases, facilitate when2meet for future group meetings
+
+***
+
