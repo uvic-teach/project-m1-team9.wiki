@@ -1,7 +1,7 @@
 Milestone 1:
 
 * Brendon Waters - Use Case diagram discussion, scaffold wiki
-* Brendan Wadey - Use Case diagram discussion, create Textual Use Cases
+* Brendan Wadey - Use Case diagram discussion, create Textual Use Cases, develop wiki
 * Mac Larsen - Use Case diagram discussion, create Textual Use Cases, establish Google Drive document repository
 * Albert Gorenstein - Use Case diagram discussion, initial Use Case diagram
 * Stephen Neale - Use Case diagram discussion, initial Use Case diagram, create team Discord server
