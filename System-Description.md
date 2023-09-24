@@ -1,1 +1,5 @@
 TODO: Describe the system in your own words (0.5-1 page)
+
+Mr. ED (Emergency Department) is a web-based application that lowers friction for eligible citizens to seek medical care and to decrease impact on the medical system by allowing individuals in need of medical attention to be assessed at home. Mr. ED utilizes a brief questionnaire in order to determine the severity of their medical issue prior to attending their local emergency department. Users of the system are already registered for medical care in the Province of British Columbia and can log-in with their Personal Health Number in order to undergo virtual triage. The system will then route the patient based on the severity and type of medical issue in order to minimize impact on the emergency department by directing patients with low severity or non-emergent conditions toward the appropriate care avenue.
+
+Software design/architecture to be determined and will be described here.
