@@ -6,7 +6,7 @@ Milestone 1:
 * Albert Gorenstein - Use Case diagram discussion, initial Use Case diagram
 * Stephen Neale - Use Case diagram discussion, initial Use Case diagram, create team Discord server
 * Josh Sheehan - Use Case diagram discussion, create Textual Use Cases
-* Robbie Thomlinson - Use Case diagram discussion, create Textual Use Cases, facilitate when2meet for future group meetings
+* Robbie Thomlinson - Use Case diagram discussion, create Textual Use Cases, facilitate when2meet for future group meetings, create textual use case diagram template in markdown
 
 ***
 
