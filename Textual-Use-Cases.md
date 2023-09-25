@@ -1,3 +1,3 @@
-TODO: place md of all textual use cases here. 
+The following link points to our main branch which contains our Textual Use Cases in Markdown format.
 
-[github.com/uvic-teach/project-m1-team9/blob/main/Assets/UseCases.md](https://github.com/uvic-teach/project-m1-team9/blob/538c086f252ba1ef0b69b23e1782b523f391cf40/Assets/UseCases.md#mr-ed-textual-use-cases)
+https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/UseCases.md#mr-ed-textual-use-cases
