@@ -10,3 +10,11 @@ Milestone 1:
 
 ***
 
+Milestone 2:
+* Brendon Waters - 
+* Brendan Wadey - 
+* MacKenzie Larsen -
+* Albert Gorenstein -
+* Stephen Neale -
+* Josh Sheehan -
+* Robbie Thomlinson -
