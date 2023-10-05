@@ -1,6 +1,6 @@
 # Welcome to the project-m1-team9 wiki!
 
-## This is our Wiki homepage and more details will be added as our project advances.
+## This is our Wiki homepage. Follow the links below to see our progress!
 
 ### Milestones
 
