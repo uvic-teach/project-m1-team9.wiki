@@ -21,5 +21,11 @@ Documentation for each interface or links to external site like Postman or Swagg
 
 # Contributions
 
-TODO
+* Brendon Waters - 
+* Brendan Wadey - 
+* MacKenzie Larsen - 
+* Albert Gorenstein - 
+* Stephen Neale - 
+* Josh Sheehan - 
+* Robbie Thomlinson - 
 
