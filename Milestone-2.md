@@ -23,7 +23,7 @@ Documentation for each interface or links to external site like Postman or Swagg
 
 * Brendon Waters - 
 * Brendan Wadey - 
-* MacKenzie Larsen - 
+* MacKenzie Larsen - Implementation of email notification python script and "mock".
 * Albert Gorenstein - 
 * Stephen Neale - 
 * Josh Sheehan - 
