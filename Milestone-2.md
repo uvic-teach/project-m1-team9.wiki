@@ -22,7 +22,7 @@ Documentation for each interface or links to external site like Postman or Swagg
 # Contributions
 
 * Brendon Waters - 
-* Brendan Wadey - 
+* Brendan Wadey - Notification microservice C&C, issues management
 * MacKenzie Larsen - Implementation of email notification python script and "mock".
 * Albert Gorenstein - 
 * Stephen Neale - 
