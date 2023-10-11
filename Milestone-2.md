@@ -26,6 +26,6 @@ Documentation for each interface or links to external site like Postman or Swagg
 * MacKenzie Larsen - Implementation of email notification python script and "mock".
 * Albert Gorenstein - 
 * Stephen Neale - 
-* Josh Sheehan - 
+* Josh Sheehan - Collection and cleaning of hospital data. Worked in collaboration on the C&C diagram for EDMapservice 
 * Robbie Thomlinson - 
 
