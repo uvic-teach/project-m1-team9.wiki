@@ -28,6 +28,6 @@ Documentation for each interface or links to external site like Postman or Swagg
 * MacKenzie Larsen - Implementation of email notification python script and "mock", PatinetNotificationSequenceDiagram.drawio.png
 * Albert Gorenstein - 
 * Stephen Neale - 
-* Josh Sheehan - Collection and cleaning of hospital data. Worked in collaboration on the C&C diagram for EDMapservice 
+* Josh Sheehan - Collection and cleaning of hospital data. Worked in collaboration on the C&C diagram for EDMapservice, Locate Nearby Solution sequence Diagram. 
 * Robbie Thomlinson - 
 
