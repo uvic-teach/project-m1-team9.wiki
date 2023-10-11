@@ -25,7 +25,7 @@ Documentation for each interface or links to external site like Postman or Swagg
 
 * Brendon Waters - Issues management
 * Brendan Wadey - Notification microservice C&C, issues management, update System Description
-* MacKenzie Larsen - Implementation of email notification python script and "mock".
+* MacKenzie Larsen - Implementation of email notification python script and "mock", PatinetNotificationSequenceDiagram.drawio.png
 * Albert Gorenstein - 
 * Stephen Neale - 
 * Josh Sheehan - Collection and cleaning of hospital data. Worked in collaboration on the C&C diagram for EDMapservice 
