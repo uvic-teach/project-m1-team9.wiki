@@ -1,1 +1,0 @@
-TODO: Create Component Diagram and textual description
