@@ -23,7 +23,7 @@ Documentation for each interface or links to external site like Postman or Swagg
 
 # Contributions
 
-* Brendon Waters - Issues management, explore user management micro-service mock implementation options (Flask, Django)
+* Brendon Waters - Issues management, explore user management micro-service mock implementation options (Flask, Django), Log-in Sequence Diagram
 * Brendan Wadey - Notification microservice C&C, issues management, update System Description
 * MacKenzie Larsen - Implementation of email notification python script and "mock", PatinetNotificationSequenceDiagram.drawio.png
 * Albert Gorenstein - 
