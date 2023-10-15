@@ -9,9 +9,31 @@ Software architecture has been designed following a microservice paradigm. We ha
 TODO: VER2
 
 # Component and Connector View
+UML Component Diagram and textual description of design explaining each microservice.
 
-UML Component Diagram and textual description of design explaining each microservice
-Sequence Diagrams for each Scenario (each use case) and textual description
+## Overall System View
+![M2 CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/M2%20C%26C%20System%20Diagram.drawio.png)
+
+
+## Map Service Detailed View
+[[todo: embed image when branches are merged]]
+
+[[todo: textual description]]
+
+## User Registration Service Detailed View
+[[todo: embed image when branches are merged]]
+
+[[todo: textual description]]
+
+## Notification Service Detailed View
+[[todo: embed image when branches are merged]]
+
+
+
+# Sequence Diagrams
+For each Scenario (each use case) and textual description
+
+
 
 # Allocation View
 
