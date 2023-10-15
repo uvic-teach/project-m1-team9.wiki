@@ -14,19 +14,27 @@ UML Component Diagram and textual description of design explaining each microser
 ## Overall System View
 ![M2 CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/M2%20C%26C%20System%20Diagram.drawio.png)
 
+Our system utilizes five major components, identified as Microservices, to function.
+1. User Management System - A component which accesses the database, sorts and organizes it, and provides user information to the components which require such information. As of now, only the Triage System requires an interface, in order to compare past user history with a current active triage process.
+2. Triage System - An out-of-scope component, identified by its black component symbol. Assumed to behave correctly, and requests info from the User Management System's interface, as well as contacts the Notification System through their interface.
+3. Notification System - A component which handles sending messages to users of the ED system who have opted in at the end of the triage process. Provides a interface to the Triage System, for it to pass info to the Notification system and begin the notification process. Accesses the interface given by the ED Load System to query current status of EDs, to inform when to send the notification.
+4. ED Load System - Another out-of-scope component, similarly identified by a black component symbol. Assumed to behave correctly, and provides interfaces to both the Maps System and the Notification System, through which info of current ED loads are accessed.
+5. Maps System - A component which displays a local map with nearby EDs, as well as their current load. Accesses the interface given by the ED Load System to represent the location and current status of EDs within a certain area.
+
+Each component given a label of <<Microservice>>, with the exception of the ED Load System and Triage System, are expanded upon in their own C&C diagram, as seen below.
 
 ## Map Service Detailed View
-[[todo: embed image when branches are merged]]
+todo: embed image when branches are merged
 
-[[todo: textual description]]
+todo: textual description
 
 ## User Registration Service Detailed View
-[[todo: embed image when branches are merged]]
+todo: embed image when branches are merged
 
-[[todo: textual description]]
+todo: textual description
 
 ## Notification Service Detailed View
-[[todo: embed image when branches are merged]]
+todo: embed image when branches are merged
 
 
 
