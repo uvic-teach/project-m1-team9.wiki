@@ -7,7 +7,7 @@ Software design/architecture to be determined and will be described here.
 # Use Case View
 
 Our current working version of the Use Case Diagram:
-![Use Case Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/UseCaseDiagram.drawio.png)
+![Use Case Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M1/UseCaseDiagram.drawio.png)
 
 # Textual Use Case Descriptions
 
