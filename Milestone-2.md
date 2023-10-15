@@ -21,7 +21,7 @@ Our system utilizes five major components, identified as Microservices, to funct
 4. ED Load System - Another out-of-scope component, similarly identified by a black component symbol. Assumed to behave correctly, and provides interfaces to both the Maps System and the Notification System, through which info of current ED loads are accessed.
 5. Maps System - A component which displays a local map with nearby EDs, as well as their current load. Accesses the interface given by the ED Load System to represent the location and current status of EDs within a certain area.
 
-Each component given a label of <<Microservice>>, with the exception of the ED Load System and Triage System, are expanded upon in their own C&C diagram, as seen below.
+Each component given a label of <\<Microservice>>, with the exception of the ED Load System and Triage System, are expanded upon in their own C&C diagram, as seen below.
 
 ## Map Service Detailed View
 todo: embed image when branches are merged
