@@ -47,6 +47,12 @@ For each Scenario (each use case) and textual description
 
 UML Deployment Diagram and textual description of chosen deployment technologies (per microservice). Describe and point out evidence that you have successfully deployment skeleton microservice stubs. Team responsibility table showing which team members work on which microservice component
 
+|   Microservice  | Team members         |
+|:---------------:|----------------------|
+| User management | Robbie, Brendon      |
+| Notifications   | Albert, Brendan, Mac |
+| Maps            | Stephen, Josh        |
+
 # Interface Specifications
 
 Documentation for each interface or links to external site like Postman or Swaggerhub
