@@ -54,10 +54,10 @@ Documentation for each interface or links to external site like Postman or Swagg
 # Contributions
 
 * Brendon Waters - Issues management, explore user management micro-service mock implementation options (Flask, Django), Log-in Sequence Diagram
-* Brendan Wadey - Notification microservice C&C, issues management, update System Description
+* Brendan Wadey - Notification microservice C&C, Overall System C&C and its textual description, issues management, update System Description
 * MacKenzie Larsen - Implementation of email notification python script and "mock", PatinetNotificationSequenceDiagram.drawio.png
-* Albert Gorenstein - 
-* Stephen Neale - 
+* Albert Gorenstein - Virtual Triage sequence diagram
+* Stephen Neale - Map System implementation
 * Josh Sheehan - Collection and cleaning of hospital data. Worked in collaboration on the C&C diagram for EDMapservice, Locate Nearby Solution sequence Diagram. 
 * Robbie Thomlinson - User Management Component and Sequence Diagrams
 
