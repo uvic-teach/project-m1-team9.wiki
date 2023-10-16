@@ -31,17 +31,17 @@ Each component given a label of <\<Microservice>>, with the exception of the ED 
 ## Map Service Detailed View
 ![Map Service Detailed View](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/Map_CC.png)
 
-todo: textual description
+TODO: textual description
 
 ## User Management Service Detailed View
 ![User Management Service Detailed View](https://github.com/uvic-teach/project-m1-team9/blob/31febede5c38eb53df9076228ec1b06e17cc1357/Assets/M2/UserManagementServiceAssets/UserManage_CC.drawio.png)
 
-todo: textual description
+TODO: textual description
 
 ## Notification Service Detailed View
 ![Notification Service Detailed View](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_CC.png)
 
-todo: textual description
+TODO: textual description
 
 # Sequence Diagrams
 
@@ -49,17 +49,29 @@ todo: textual description
 
 ![Login Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Login_SD.png)
 
+TODO: textual description
+
 ![Registration Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Registration_SD.drawio.png)
+
+TODO: textual description
 
 ## Notifications
 
 ![Notification Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png)
 
+TODO: textual description
+
 ## Maps
 
 ![Nearby Solution Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/NearbySolution_SD.drawio.png)
 
+TODO: textual description
 
+## View ED Loads (NYI)
+
+![View ED Loads Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/NViewEDLoads_SD.drawio.png)
+
+TODO: textual description
 
 # Allocation View
 
@@ -69,14 +81,21 @@ UML Deployment Diagram and textual description of chosen deployment technologies
 
 ![User Management Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/UserManage_DD.png)
 
+TODO: textual description
 
 ## Notifications
 
 TBD
 
+TODO: textual description
+
 ## Maps
 
 ![Maps Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/Map_DD.png)
+
+TODO: textual description
+
+## Microservice Contribution Table
 
 |   Microservice  | Team Members         |
 |:---------------:|----------------------|
