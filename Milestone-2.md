@@ -6,7 +6,9 @@ Software architecture has been designed following a microservice paradigm. We ha
 
 # Use Case Diagram
 
-TODO: VER2
+![Use Case Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M1/UseCaseDiagram.drawio.png)
+
+Use Case Descriptions: <https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M1/UseCases.md>
 
 # Component and Connector View
 UML Component Diagram and textual description of design explaining each microservice.
