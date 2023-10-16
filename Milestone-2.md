@@ -42,17 +42,18 @@ todo: embed image when branches are merged
 
 ## User Management
 
-![https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/UserManagementServiceAssets/Login_SD.png](https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/UserManagementServiceAssets/Login_SD.png)
+![https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Login_SD.png](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Login_SD.png)
 
-![https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/UserManagementServiceAssets/Registration_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/UserManagementServiceAssets/Registration_SD.drawio.png)
+![https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Registration_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Registration_SD.drawio.png)
 
 ## Notifications
 
-![https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png)
+![https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png)
 
 ## Maps
 
-![https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/MapServiceAssets/NearbySolution_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/MapServiceAssets/NearbySolution_SD.drawio.png)
+![https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/NearbySolution_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/NearbySolution_SD.drawio.png)
+
 
 
 # Allocation View
