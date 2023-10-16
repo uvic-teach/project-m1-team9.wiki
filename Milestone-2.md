@@ -69,7 +69,7 @@ TODO: textual description
 
 ## View ED Loads (NYI)
 
-![View ED Loads Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/ViewEDLoads_SD.drawio.png)
+![View ED Loads Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/ViewEDLoads_SD.drawio.png)
 
 TODO: textual description
 
