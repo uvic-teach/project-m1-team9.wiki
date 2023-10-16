@@ -34,7 +34,7 @@ Each component given a label of <\<Microservice>>, with the exception of the ED 
 todo: textual description
 
 ## User Management Service Detailed View
-![User Management Service Detialed View](https://github.com/uvic-teach/project-m1-team9/blob/31febede5c38eb53df9076228ec1b06e17cc1357/Assets/M2/UserManagementServiceAssets/UserManage_CC.drawio.png)
+![User Management Service Detailed View](https://github.com/uvic-teach/project-m1-team9/blob/31febede5c38eb53df9076228ec1b06e17cc1357/Assets/M2/UserManagementServiceAssets/UserManage_CC.drawio.png)
 
 todo: textual description
 
@@ -47,23 +47,36 @@ todo: textual description
 
 ## User Management
 
-![https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Login_SD.png](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Login_SD.png)
+![Login Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Login_SD.png)
 
-![https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Registration_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Registration_SD.drawio.png)
+![Registration Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Registration_SD.drawio.png)
 
 ## Notifications
 
-![https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png)
+![Notification Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png)
 
 ## Maps
 
-![https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/NearbySolution_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/NearbySolution_SD.drawio.png)
+![Nearby Solution Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/NearbySolution_SD.drawio.png)
 
 
 
 # Allocation View
 
 UML Deployment Diagram and textual description of chosen deployment technologies (per microservice). Describe and point out evidence that you have successfully deployment skeleton microservice stubs. Team responsibility table showing which team members work on which microservice component
+
+## User Management
+
+![User Management Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/3172c84efa43f8261bec4d7ce52b3bb929aada74/Assets/M2/UserManagementServiceAssets/UserManage_DD.png)
+
+
+## Notifications
+
+TBD
+
+## Maps
+
+![Maps Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/3172c84efa43f8261bec4d7ce52b3bb929aada74/Assets/M2/MapServiceAssets/Map_DD.png)
 
 |   Microservice  | Team Members         |
 |:---------------:|----------------------|
