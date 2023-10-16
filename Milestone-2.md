@@ -39,9 +39,9 @@ todo: embed image when branches are merged
 todo: textual description
 
 ## Notification Service Detailed View
-todo: embed image when branches are merged
+![Notification Service Detailed View](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_CC.png)
 
-
+todo: textual description
 
 # Sequence Diagrams
 
