@@ -7,11 +7,11 @@ Software design/architecture to be determined and will be described here.
 # Use Case View
 
 Our current working version of the Use Case Diagram:
+
 ![Use Case Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M1/UseCaseDiagram.drawio.png)
 
 # Textual Use Case Descriptions
 
-The following link points to our main branch which contains our Textual Use Cases in Markdown format.
 
 Use Case Textual Descriptions can be found on their wiki page: [Use Case Descriptions](UseCases)
 
