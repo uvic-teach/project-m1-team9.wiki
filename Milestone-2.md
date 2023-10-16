@@ -39,15 +39,27 @@ todo: embed image when branches are merged
 
 
 # Sequence Diagrams
-For each Scenario (each use case) and textual description
 
+## User Management
+
+![https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/UserManagementServiceAssets/Login_SD.png](https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/UserManagementServiceAssets/Login_SD.png)
+
+![https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/UserManagementServiceAssets/Registration_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/UserManagementServiceAssets/Registration_SD.drawio.png)
+
+## Notifications
+
+![https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png)
+
+## Maps
+
+![https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/MapServiceAssets/NearbySolution_SD.drawio.png](https://github.com/uvic-teach/project-m1-team9/blob/2951566791b5a8278d41bd2d42c4f11009c783cb/Assets/M2/MapServiceAssets/NearbySolution_SD.drawio.png)
 
 
 # Allocation View
 
 UML Deployment Diagram and textual description of chosen deployment technologies (per microservice). Describe and point out evidence that you have successfully deployment skeleton microservice stubs. Team responsibility table showing which team members work on which microservice component
 
-|   Microservice  | Team members         |
+|   Microservice  | Team Members         |
 |:---------------:|----------------------|
 | User Management | Robbie, Brendon      |
 | Notifications   | Albert, Brendan, Mac |
@@ -55,11 +67,11 @@ UML Deployment Diagram and textual description of chosen deployment technologies
 
 # Interface Specifications
 
-Interface Specfication for the UserManagement microservice can be found here: [Assets/M2/UserManagementServiceAssets/UserManage_REST.md](Assets/M2/UserManagementServiceAssets/UserManage_REST.md)
+Interface Specification for the UserManagement microservice can be found here: [Assets/M2/UserManagementServiceAssets/UserManage_REST.md](Assets/M2/UserManagementServiceAssets/UserManage_REST.md)
 
 # Contributions
 
-* Brendon Waters - Issues management, explore user management micro-service mock implementation options (Flask, Django), Log-in Sequence Diagram
+* Brendon Waters - Issue management, explore user management micro-service mock implementation options (Flask, Django), Log-in Sequence Diagram and textual description, scaffold Django user management microservice app, 
 * Brendan Wadey - Notification micro-service C&C, Overall System C&C and its textual description, issues management, update System Description
 * MacKenzie Larsen - Implementation of email notification python script and "mock", PatientNotificationSequenceDiagram.drawio.png
 * Albert Gorenstein - Virtual Triage sequence diagram
