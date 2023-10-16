@@ -33,8 +33,8 @@ Each component given a label of <\<Microservice>>, with the exception of the ED 
 
 todo: textual description
 
-## User Registration Service Detailed View
-todo: embed image when branches are merged
+## User Management Service Detailed View
+![User Management Service Detialed View](https://github.com/uvic-teach/project-m1-team9/blob/31febede5c38eb53df9076228ec1b06e17cc1357/Assets/M2/UserManagementServiceAssets/UserManage_CC.drawio.png)
 
 todo: textual description
 
