@@ -2,7 +2,7 @@
 
 This is our Wiki homepage. Follow the links below to see our progress!
 
-### Milestones
+## Milestones
 
 > [Milestone 1](https://github.com/uvic-teach/project-m1-team9/wiki/Milestone-1)
 
