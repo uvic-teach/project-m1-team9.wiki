@@ -82,7 +82,7 @@ TODO: textual description
 
 # Sequence Diagrams
 
-## User Management
+## Done by User Management group
 
 ![Login Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Login_SD.png)
 
@@ -92,17 +92,57 @@ TODO: textual description
 
 TODO: textual description
 
-## Notifications
+## Done by Notifications group
 
 ![Notification Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png)
 
 TODO: textual description
 
-## Maps
+## Done by Maps group
 
-![Nearby Solution Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/NearbySolution_SD.drawio.png)
+### Real Triage
 
-TODO: textual description
+![Real Triage SD](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/RealTriage_SD.png)
+
+### Description:
+The Real Triage Sequence Diagram demonstrates how a user would be directed to visit an Emergency Department (ED) for an in-person triage.
+
+### Participants:
+- **User**: The User is a person that is eligible to recieve medical care in BC that is registered with MSP and has a Personal Health Number (PHN).
+- **User Interface (UI)**: Represented the Mister ED web based interface for the User to access the system.
+- **Emergency Department (ED)**: Emergency Department that recieves the user for an in-person triage with intent of assuming responsibility of care for the user afterwards.
+- **Database (DB)**: Stores user appointment and ED schedule data to orchestrate when the user is to visit the ED in person.
+
+### Messages:
+1. **Take virtual triage**: User accepts a virtual triage on the Mister ED interface.
+2. **Make ED appointment**: UI forwards user credentials and virtual triage results to the DB for scheduling a visit to an ED.
+3. **Make in-person triage appointment**: UI forwards user credentials and the failed virtual triage results to the DB for an in-person triage appointment with an ED.
+4. **Notify of appointment**: DB notifies the Emergency Department that an appointment with a user was successfully scheduled, with details on whether it is for an in-person triage or for post-triage care.
+5. **Appointment made**: DB notifies the user interface that an in-person triage or post-triage care appointment has been successfully scheduled, with details on location and time.
+6. **Appointment information**: User interface displays to the user that an appointment has been successfully made, with details on the ED location, and time.
+
+### Nearby Solution
+
+![Nearby Solution Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NearbySolution_SD.drawio.png)
+
+### Description:
+The Nearby ED location sequence Diagram shows the sequence that occurs when a patient wants to use the feature to quickly find a hospital or other form of care nearest them. 
+
+### Participants:
+- Patient: THe patient is the user that is trying to locate a health service near them.
+- MR ED System: The MR ed system is the interface that the patient interacts with.
+- Map Service: The map sevice is an equivalent to google maps that has data on coordinates of health services.
+- ED: A Emergency Department that can provide care to patients
+- GP clinic: a clinic that provide care to patients
+
+### Messages:
+1. Open MR ED System: user opens up the mr ed system so they can interact with the interface
+2. Input Desired Locations: User while within The MrED system inputs the desired Health locations that they would like to use.
+3. Look for Desired Location: System goes to map service to grab information on the available locations based on user input.
+4. Return Suitable Location: map service finds and returns locations that work based on users input.
+5. System shows users locations and care options: Interface shows user a list of the options of care and location.
+6. Patient Chooses Available care and location option: Pick one of the options that was presented.
+7. MR ED Notifies chosen destination: System interacts with the chosen location to update the locations queue, etc.
 
 ## View ED Loads (NYI)
 
