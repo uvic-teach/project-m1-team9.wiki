@@ -127,11 +127,9 @@ TODO: textual description
 
 # Sequence Diagrams
 
-## Done by User Management group
+## SD-4 Sign-in to Mr. ED
 
 ![Login Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Login_SD.png)
-
-### SD-4: Sign-in to Mr. ED
 
 #### Description:
 The Login Sequence Diagram demonstrates the exchange of messages between the User,
@@ -155,10 +153,9 @@ UI, Authentication Server, and Database.
 
 ***
 
+## SD-5: Register to Mr ED
 
 ![Registration Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/Registration_SD.drawio.png)
-
-### SD-5: Register to Mr ED
 
 #### Description:
 The registration sequence diagram represents the process of registering a new users with the Mr ED system.  This includes interaction with a 3rd part authentication provider.
@@ -196,15 +193,13 @@ The registration sequence diagram represents the process of registering a new us
 
 ***
 
-## Done by Notifications group
+## Notification Sequence
 
 ![Notification Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_SD.drawio.png)
 
 TODO: textual description
 
-## Done by Maps group
-
-### Real Triage
+## Real Triage Sequence
 
 ![Real Triage SD](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/RealTriage_SD.png)
 
@@ -225,7 +220,7 @@ The Real Triage Sequence Diagram demonstrates how a user would be directed to vi
 5. **Appointment made**: DB notifies the user interface that an in-person triage or post-triage care appointment has been successfully scheduled, with details on location and time.
 6. **Appointment information**: User interface displays to the user that an appointment has been successfully made, with details on the ED location, and time.
 
-### Nearby Solution
+## Nearby Solution Sequence
 
 ![Nearby Solution Sequence Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NearbySolution_SD.drawio.png)
 
