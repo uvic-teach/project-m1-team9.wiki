@@ -13,7 +13,7 @@ Our current working version of the Use Case Diagram:
 
 The following link points to our main branch which contains our Textual Use Cases in Markdown format.
 
-<https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M1/UseCases.md>
+Use Case Textual Descriptions can be found on their wiki page: [Use Case Descriptions](UseCases)
 
 # Contributions
 
