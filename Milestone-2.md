@@ -79,7 +79,7 @@ Interface Specification for the UserManagement microservice can be found here:
 * Brendan Wadey - Notification micro-service C&C, Overall System C&C and its textual description, issues management, update System Description
 * MacKenzie Larsen - Implementation of email notification python script and "mock", PatientNotificationSequenceDiagram.drawio.png
 * Albert Gorenstein - Virtual Triage sequence diagram
-* Stephen Neale - Map System implementation
-* Josh Sheehan - Collection and cleaning of hospital data. Worked in collaboration on the C&C diagram for EDMapservice, Locate Nearby Solution sequence Diagram. 
+* Stephen Neale - Map Service implementation, Map Service C&C diagram and description, Map Service deployment diagram and description, Real Triage sequence diagram and description.
+* Josh Sheehan - Map Service implementation. Collection and cleaning of hospital data. Worked in collaboration on the C&C and deployment diagram for EDMapservice, Locate Nearby Solution sequence Diagram. 
 * Robbie Thomlinson - User Management Component and Sequence Diagrams
 
