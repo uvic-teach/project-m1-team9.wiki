@@ -502,10 +502,10 @@ Interface Specification for the UserManagement microservice can be found here:
 
 # Contributions
 
-* **Brendon Waters** - Issue management, explore user management micro-service mock implementation options (Flask, Django), Log-in Sequence Diagram and textual description, scaffold Django user management microservice app, 
-* **Brendan Wadey** - Notification micro-service C&C, Overall System C&C and its textual description, issues management, update System Description
-* **MacKenzie Larsen** - Implementation of email notification python script and "mock", PatientNotificationSequenceDiagram.drawio.png with textual description
+* **Brendon Waters** - Issue management, explore user management micro-service mock implementation options (Flask, Django), Log-in Sequence Diagram and textual description, scaffold Django user management microservice app, Wiki management.
+* **Brendan Wadey** - Notification micro-service C&C, Overall System C&C and its textual description, issues management, update System Description.
+* **MacKenzie Larsen** - Implementation of email notification python script and "mock", PatientNotificationSequenceDiagram.drawio.png with textual description.
 * **Albert Gorenstein** - Virtual Triage sequence diagram, and description. Notification deployment diagram and description. Notif CC diagram description. Conceptual work in how to properly work with microservices to implement the project.
 * **Stephen Neale** - Map Service implementation, Map Service C&C diagram and description, Map Service deployment diagram and description, Real Triage sequence diagram and description.
 * **Josh Sheehan** - Map Service implementation. Collection and cleaning of hospital data. Worked in collaboration on the C&C and deployment diagram for EDMapservice, Locate Nearby Solution sequence Diagram. 
-* **Robbie Thomlinson** - User Management Component and Sequence Diagrams
+* **Robbie Thomlinson** - User Management Component and Sequence Diagrams.
