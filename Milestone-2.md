@@ -68,7 +68,8 @@ UML Deployment Diagram and textual description of chosen deployment technologies
 
 # Interface Specifications
 
-Interface Specification for the UserManagement microservice can be found here: [Assets/M2/UserManagementServiceAssets/UserManage_REST.md](Assets/M2/UserManagementServiceAssets/UserManage_REST.md)
+Interface Specification for the UserManagement microservice can be found here:
+[https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/UserManage_REST.md](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/UserManage_REST.md)
 
 # Contributions
 
