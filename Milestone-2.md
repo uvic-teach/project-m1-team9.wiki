@@ -49,19 +49,19 @@ UML Deployment Diagram and textual description of chosen deployment technologies
 
 |   Microservice  | Team members         |
 |:---------------:|----------------------|
-| User management | Robbie, Brendon      |
+| User Management | Robbie, Brendon      |
 | Notifications   | Albert, Brendan, Mac |
 | Maps            | Stephen, Josh        |
 
 # Interface Specifications
 
-Documentation for each interface or links to external site like Postman or Swaggerhub
+Interface Specfication for the UserManagement microservice can be found here: [Assets/M2/UserManagementServiceAssets/UserManage_REST.md](Assets/M2/UserManagementServiceAssets/UserManage_REST.md)
 
 # Contributions
 
 * Brendon Waters - Issues management, explore user management micro-service mock implementation options (Flask, Django), Log-in Sequence Diagram
-* Brendan Wadey - Notification microservice C&C, Overall System C&C and its textual description, issues management, update System Description
-* MacKenzie Larsen - Implementation of email notification python script and "mock", PatinetNotificationSequenceDiagram.drawio.png
+* Brendan Wadey - Notification micro-service C&C, Overall System C&C and its textual description, issues management, update System Description
+* MacKenzie Larsen - Implementation of email notification python script and "mock", PatientNotificationSequenceDiagram.drawio.png
 * Albert Gorenstein - Virtual Triage sequence diagram
 * Stephen Neale - Map System implementation
 * Josh Sheehan - Collection and cleaning of hospital data. Worked in collaboration on the C&C diagram for EDMapservice, Locate Nearby Solution sequence Diagram. 
