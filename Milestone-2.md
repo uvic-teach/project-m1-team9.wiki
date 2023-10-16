@@ -67,7 +67,7 @@ UML Deployment Diagram and textual description of chosen deployment technologies
 
 ## User Management
 
-![User Management Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/3172c84efa43f8261bec4d7ce52b3bb929aada74/Assets/M2/UserManagementServiceAssets/UserManage_DD.png)
+![User Management Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/UserManage_DD.png)
 
 
 ## Notifications
@@ -76,7 +76,7 @@ TBD
 
 ## Maps
 
-![Maps Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/3172c84efa43f8261bec4d7ce52b3bb929aada74/Assets/M2/MapServiceAssets/Map_DD.png)
+![Maps Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/Map_DD.png)
 
 |   Microservice  | Team Members         |
 |:---------------:|----------------------|
