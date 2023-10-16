@@ -73,7 +73,52 @@ Below is a textual explanation of the Map microservice, designed to render a map
 ## User Management Service Detailed View
 ![User Management Service Detailed View](https://github.com/uvic-teach/project-m1-team9/blob/31febede5c38eb53df9076228ec1b06e17cc1357/Assets/M2/UserManagementServiceAssets/UserManage_CC.drawio.png)
 
-TODO: textual description
+### User Management Component Diagram Description
+
+#### Description
+
+#### Ports
+
+##### ManageUsers
+The User Management microservice supplies a ManageUsers interface that gives access to user data, and user registration functionality.  This interface is structured as a REST API.
+
+##### DB Access
+The User Management microservice depends on access to a database.  This database is soley accessed by the user management microservice.  This access is abstracted through an interface to lower the dependancy on the particular DB schema being used.
+
+#### Sub Components
+
+##### User Repository
+###### Description
+This component further abstracts access to the database by providing specific user queries.
+###### Provides
+- User repository
+###### Dependencies
+- Access to user database
+
+##### User Service
+###### Description
+Implements business logic, and provides abstracted functionality needed for REST API endpoint requests.
+###### Provides
+- User service
+###### Dependencies
+- User repository
+- User registration
+
+##### User Registration
+###### Description
+A component that is responsible for user registration logic.  This component is necesary to decrease dependancy on some specific registration strategy (what data is required, how auth is handled, etc...).
+###### Provides
+- User registration logic
+###### Dependencies
+- None
+
+##### User Controller
+###### Description
+A component that handles REST API routes. This component will be responsible for responding to requests.
+###### Provides
+- User controller
+###### Dependencies
+- User service
 
 ## Notification Service Detailed View
 ![Notification Service Detailed View](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_CC.png)
