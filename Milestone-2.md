@@ -123,7 +123,7 @@ A component that handles REST API routes. This component will be responsible for
 ## Notification Service Detailed View
 ![Notification Service Detailed View](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/NotificationServiceAssets/Notification_CC.png)
 
-TODO: textual description
+This CC diagram describes how emails.py accesses ED loads from an external system which it depends on. It's also shown that email_notification.py depends on using Gmail to send emails and messages to the outside world.
 
 # Sequence Diagrams
 
