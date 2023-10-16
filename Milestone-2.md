@@ -11,7 +11,10 @@ Software architecture has been designed following a microservice paradigm. We ha
 Use Case Textual Descriptions can be found on their wiki page: [Use Case Descriptions](UseCases)
 
 # Component and Connector View
+
 UML Component Diagram and textual description of design explaining each microservice.
+
+![Component & Connector View Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/OverallSystem_CC.drawio.png)
 
 ## Overall System View
 ![M2 CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/M2%20C%26C%20System%20Diagram.drawio.png)
@@ -26,7 +29,7 @@ Our system utilizes five major components, identified as Microservices, to funct
 Each component given a label of <\<Microservice>>, with the exception of the ED Load System and Triage System, are expanded upon in their own C&C diagram, as seen below.
 
 ## Map Service Detailed View
-todo: embed image when branches are merged
+![Map Service Detailed View](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/Map_CC.png)
 
 todo: textual description
 
