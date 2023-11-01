@@ -28,10 +28,11 @@ Selected Architecture Tactics
 
 How Chosen Tactics were Manifested in Design
 - Resource Allocation Policies: The map systems are focused on efficient allocation of the resources needed to run the map service
-- Resource monitoring: Monitor the programs resource usage  
+- Resource monitoring: Monitor the programs resource usage and resource efficientcies 
 
 The Plan to test if your QA objective will be met
-- The plan to test if 
+- Our QA objection is to have a response time of under 5 seconds 
+- The plan to test our QA objective is to use the google tool "google cloud App engine Monitoring" to see every the response latencies.  
 
 # Design Patterns
 
