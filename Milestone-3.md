@@ -34,7 +34,7 @@ The Plan to test if your QA objective will be met
 - Our QA objection is to have a response time of under 5 seconds 
 - The plan to test our QA objective is to use the google tool "google cloud App engine Monitoring" to see every the response latencies.  
 ![image](https://github.com/uvic-teach/project-m1-team9/assets/145617503/80e3abfd-8020-4639-bcd2-e0533ade8e48)
-- Image of the Google cloud App Engine Monitoring a response latency  
+- Image of the Google cloud App Engine Monitoring a response latency and where other metrics will be taken to test  
 
 # Design Patterns
 
