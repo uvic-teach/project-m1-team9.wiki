@@ -15,6 +15,16 @@ todo: describe each of these design patterns in general and how they manifest in
 ![image](https://github.com/uvic-teach/project-m1-team9/assets/145617503/7542ff4a-5b11-499a-9139-a1cadae2589a)
 
 ### Description
+- Starts: The starting state is in a waiting state
+- The next state is the get request sent in by the user to take it out of the idle state
+- Next state is reading the url to boot up the web interface
+- Then from the url state there are two possible states out of it. 
+a) Error state where was unable to read url 
+b) successfully read url then proceeds into the state for compiling data
+- The compiling data state is where the four cities are available to compile for the map. 
+- then all on of the four cities is chosen after data is compiled.
+- Then Render html response for the chosen area
+- when done with html response back to idle/waiting state (start)   
 
 # Activity Model
 todo: include the Activity Diagrams. Please add a textual explanation (not just the diagram).
