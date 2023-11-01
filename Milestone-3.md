@@ -15,12 +15,16 @@ todo: include the Statemachine Diagrams. Please add a textual explanation (not j
 # Activity Model
 todo: include the Activity Diagrams. Please add a textual explanation (not just the diagram).
 
+## Maps Activity Model
+
+
+
 # Contributions
 
 * **Brendon Waters** - Scrum board management, issue management, wiki management, user management dev
 * **Brendan Wadey** - Notification diagrams, scrum board management, wiki management
 * **MacKenzie Larsen** - Notification dev lead
 * **Albert Gorenstein** - Notification development, notification diagrams
-* **Stephen Neale** - Maps development, scrum board management
+* **Stephen Neale** - Maps development, maps CI/CD development, scrum board management, maps activity diagram, maps design pattern writeup/implementation
 * **Josh Sheehan** - Maps development
 * **Robbie Thomlinson** - User management dev
