@@ -11,6 +11,7 @@ todo: describe each of these design patterns in general and how they manifest in
 
 # State Models
 
+## Maps State Model Diagram
 ![image](https://github.com/uvic-teach/project-m1-team9/assets/145617503/7542ff4a-5b11-499a-9139-a1cadae2589a)
 
 ### Description
