@@ -10,7 +10,10 @@ todo: (1) include your check list, (2) the architecture tactic you selected, (3)
 todo: describe each of these design patterns in general and how they manifest in your design.
 
 # State Models
-todo: include the Statemachine Diagrams. Please add a textual explanation (not just the diagrams).
+
+![image](https://github.com/uvic-teach/project-m1-team9/assets/145617503/7542ff4a-5b11-499a-9139-a1cadae2589a)
+
+### Description
 
 # Activity Model
 todo: include the Activity Diagrams. Please add a textual explanation (not just the diagram).
