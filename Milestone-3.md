@@ -54,6 +54,37 @@ Depending on the selected location, set the appropriate concrete strategy (e.g.,
 4. Generate Map:
 When the map needs to be generated, we then call the `generateCoordinates()` method on the `location_strategy`, set this in the view context. This will use the algorithm specific to the chosen location to get the coordinate data.
 
+Here is a basic mockup of the strategy in EDMap's `views.py`:
+
+```
+# Define the Strategy Interface
+class LocationStrategy:
+    def generateCoordinates(self):
+        pass
+
+# Implement Concrete Strategies
+class VictoriaLocationStrategy(LocationStrategy):
+    def generateCoordinates(self):
+        return (48.4284, -123.3656)
+
+class SydneyLocationStrategy(LocationStrategy):
+    def generateCoordinates(self):
+        return (-33.8688, 151.2093)
+
+# Context Class (Django View)
+class MapView:
+    def set_location_strategy(self, location):
+        if location == 'Victoria':
+            self.location_strategy = VictoriaLocationStrategy()
+        elif location == 'Sydney':
+            self.location_strategy = SydneyLocationStrategy()
+
+    def get_context_data(self, location):
+        self.set_location_strategy(location)
+        coordinates = self.location_strategy.generateCoordinates()
+        return {'coordinates': coordinates}
+```
+
 # State Models
 
 ## Maps State Model Diagram
