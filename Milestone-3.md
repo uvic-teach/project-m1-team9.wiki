@@ -137,5 +137,5 @@ Flow:
 * **MacKenzie Larsen** - Notification dev lead
 * **Albert Gorenstein** - Notification development, notification diagrams
 * **Stephen Neale** - Maps development, maps CI/CD development, scrum board management, maps activity diagram, maps design pattern writeup/implementation
-* **Josh Sheehan** - Maps development, Map state model diagram
+* **Josh Sheehan** - Maps development, Map state model diagram, map architecture tactics 
 * **Robbie Thomlinson** - User management dev 
