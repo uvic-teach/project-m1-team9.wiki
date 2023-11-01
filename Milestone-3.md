@@ -13,8 +13,8 @@ todo: describe the construction goals for the two sprints (Milestone 3 and Miles
 - Add additional queues or implement priority queue system.
 - Create user objects as needed, based on information from database/User management team
 
-### BEFORE SUBMISSION: 
-- Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
+### BEFORE SUBMISSION: Achievement report for Milestone 3:
+- todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
 
 
 
