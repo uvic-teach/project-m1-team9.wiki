@@ -27,10 +27,11 @@ Selected Architecture Tactics
 - Management of Resources 
 
 How Chosen Tactics were Manifested in Design
--  expand
+- Resource Allocation Policies: The map systems are focused on efficient allocation of the resources needed to run the map service
+- Resource monitoring: Monitor the programs resource usage  
 
 The Plan to test if your QA objective will be met
-- get it under x time
+- The plan to test if 
 
 # Design Patterns
 
