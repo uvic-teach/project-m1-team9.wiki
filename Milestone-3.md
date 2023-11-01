@@ -36,23 +36,23 @@ The Plan to test if your QA objective will be met
 
 ## Maps Design Pattern
 
-The most appropriate design pattern for the Maps web app would be the Strategy Pattern. The service must be able to dynamically generate a map for the user out of the four locations supported. Therefore I find it appropriate to employ different algorithms to generate coordinate data for each location. get_context_data() in the Django view class can then use the appropriate algorithm for the given location, and pass in the correct coordinate data to the HTML for map generation.
+The most appropriate design pattern for the Maps web app would be the Strategy Pattern. The service must be able to dynamically generate a map for the user out of the four locations supported. Therefore I find it appropriate to employ different algorithms to generate coordinate data for each location. `get_context_data()` in the Django view class can then use the appropriate algorithm for the given location, and pass in the correct coordinate data to the HTML for map generation.
 
 Below is our planned approach to incorporating the Strategy Plan in our web app:
 
 1. Define the Strategy Interface:
-We can make an abstract interface that declares the method needed for generating coordinate data. This could be something like LocationStrategy with a method generateCoordinates().
+We can make an abstract interface that declares the method needed for generating coordinate data. This could be something like `LocationStrategy` with a method `generateCoordinates()`.
 
 2. Implement Concrete Strategies:
-Then we can implement concrete strategy classes for each of the supported locations (Victoria, Sydney, Vancouver, Nanaimo). Each class will implement the LocationStrategy interface and provide its own algorithm for generating coordinate data.
+Then we can implement concrete strategy classes for each of the supported locations (Victoria, Sydney, Vancouver, Nanaimo). Each class will implement the `LocationStrategy` interface and provide its own algorithm for generating coordinate data.
 
 3. Context Class:
-In the main view class, we have get_context_data() which we can use to determine which location the user has selected.
-Inside this, we can make a member variable to hold the current strategy (e.g., location_strategy).
-Depending on the selected location, set the appropriate concrete strategy (e.g., if the user selects Victoria, set location_strategy to an instance of VictoriaLocationStrategy).
+In the main view class, we have `get_context_data()` which we can use to determine which location the user has selected.
+Inside this, we can make a member variable to hold the current strategy (e.g., `location_strategy`).
+Depending on the selected location, set the appropriate concrete strategy (e.g., if the user selects Victoria, set `location_strategy` to an instance of `VictoriaLocationStrategy`).
 
 4. Generate Map:
-When the map needs to be generated, we then call the generateCoordinates() method on the location_strategy, set this in the view context. This will use the algorithm specific to the chosen location to get the coordinate data.
+When the map needs to be generated, we then call the `generateCoordinates()` method on the `location_strategy`, set this in the view context. This will use the algorithm specific to the chosen location to get the coordinate data.
 
 # State Models
 
