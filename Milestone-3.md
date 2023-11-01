@@ -35,5 +35,5 @@ Actions:
 * **MacKenzie Larsen** - Notification dev lead
 * **Albert Gorenstein** - Notification development, notification diagrams
 * **Stephen Neale** - Maps development, maps CI/CD development, scrum board management, maps activity diagram, maps design pattern writeup/implementation
-* **Josh Sheehan** - Maps development
-* **Robbie Thomlinson** - User management dev
+* **Josh Sheehan** - Maps development, Map state model diagram
+* **Robbie Thomlinson** - User management dev 
