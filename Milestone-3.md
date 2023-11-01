@@ -23,11 +23,11 @@ todo: (1) include your check list, (2) the architecture tactic you selected, (3)
 ### Architecture Tactics - Availability Checklist
 
 ## Maps Architecture Tactics
-2.Selected Architecture Tactics
--
-3.How Chosen Tactics were Manifested in Design
+Selected Architecture Tactics
+-list of chosen tactics
+How Chosen Tactics were Manifested in Design
 - Response time 
-4.The Plan to test if your QA objective will be met
+The Plan to test if your QA objective will be met
 - get it under x time
 
 # Design Patterns
