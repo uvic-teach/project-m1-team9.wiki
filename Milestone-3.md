@@ -31,6 +31,14 @@ Actions:
 - Return HTML Response: If no errors occurred, the generated HTML and location map is sent back to the requester with code 200 (success).
 - Gather error data: In the event of an error during the HTML GET request (example: an invalid request URL), the Django application gathers detailed error data for an HTML error response to the requester (detailed error responses can be turned off in Django settings).
 
+Flow:
+
+1. `GET Request`: The user submits a GET request from the Mr Ed user interface with their location data in the URL.
+2. The Django application parses the request URL to determine which map to generate.
+3. `Gather context`: `get_context_data()` retrieves relevant coordinate data and passes it into the HTML template.
+4. `Generate map`: JavaScript in the HTML template generates a map with the given coordinates using the Leaflet library.
+5. `Return HTML response`: The HTML is compiled and sent back to the requester.
+
 # Contributions
 
 * **Brendon Waters** - Scrum board management, issue management, wiki management, user management dev
