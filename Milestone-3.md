@@ -15,9 +15,18 @@ todo: include the Statemachine Diagrams. Please add a textual explanation (not j
 # Activity Model
 todo: include the Activity Diagrams. Please add a textual explanation (not just the diagram).
 
-## Maps Activity Model
+## Maps Activity Flow Diagram
 
+![Maps AFD](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/Maps_AFD.png)
 
+### Description
+
+Actions:
+
+- Gather context: The Django view class function `get_context_data()`, where logic can be implemented to gather relevant data to pass into the service's HTML templates for a specific request.
+- Generate `location` map: JavaScript implemented in the service's HTML template to generate a map using the library Leaflet, and the `location` coordinates passed into the template from `get_context_data()`.
+- Return HTML Response: If no errors occurred, the generated HTML and location map is sent back to the requester with code 200 (success).
+- Gather error data: In the event of an error during the HTML GET request (example: an invalid request URL), the Django application gathers detailed error data for an HTML error response to the requester (detailed error responses can be turned off in Django settings).
 
 # Contributions
 
