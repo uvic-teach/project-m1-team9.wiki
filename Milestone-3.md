@@ -23,7 +23,6 @@ todo: (1) include your check list, (2) the architecture tactic you selected, (3)
 ### Architecture Tactics - Availability Checklist
 
 ## Maps Architecture Tactics
-
 2.Selected Architecture Tactics
 -
 3.How Chosen Tactics were Manifested in Design
