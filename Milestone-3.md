@@ -20,6 +20,16 @@ todo: describe the construction goals for the two sprints (Milestone 3 and Miles
 
 # Architecture Tactics - Availability
 todo: (1) include your check list, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) and how you plan to test whether your quality attribute objective will be met.
+### Architecture Tactics - Availability Checklist
+
+## Maps Architecture Tactics
+
+2.Selected Architecture Tactics
+-
+3.How Chosen Tactics were Manifested in Design
+- Response time 
+4.The Plan to test if your QA objective will be met
+- get it under x time
 
 # Design Patterns
 todo: describe each of these design patterns in general and how they manifest in your design.
