@@ -3,6 +3,21 @@ todo: briefly describe how we're using the scrum board / issues / tasks.
 
 todo: describe the construction goals for the two sprints (Milestone 3 and Milestone 4). Before submission, report what was achieved in terms of the Milestone 3 goals and which adjustments you had to make to Milestone 4 goals (if any). Be prepared to demo your Milestone 3 result in the lab.
 
+## Notifications Incremental Construction
+### Planned parts to finish for M3: 
+- Simple continuous queue implementation.
+- User object definition.
+- If user has an email we send an email when they pop off the queue.
+
+### Planned parts to finish for M4: 
+- Add additional queues or implement priority queue system.
+- Create user objects as needed, based on information from database/User management team
+
+### BEFORE SUBMISSION: 
+- Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
+
+
+
 # Architecture Tactics - Availability
 todo: (1) include your check list, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) and how you plan to test whether your quality attribute objective will be met.
 
