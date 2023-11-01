@@ -24,10 +24,10 @@ todo: (1) include your check list, (2) the architecture tactic you selected, (3)
 
 ## Maps Architecture Tactics
 Selected Architecture Tactics
-- list of chosen tactics
+- Management of Resources 
 
 How Chosen Tactics were Manifested in Design
-- Response time 
+-  expand
 
 The Plan to test if your QA objective will be met
 - get it under x time
