@@ -16,7 +16,16 @@ todo: describe the construction goals for the two sprints (Milestone 3 and Miles
 **BEFORE SUBMISSION: Achievement report for Milestone 3:**
 - todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
 
+## User Management Incremental Construction
+**Planned parts to finish for M3:** 
+- Implement API endpoint to add new user
+- Imlement API endpoint to update existing user (e.g. nearest/preffered ED)
 
+**Planned parts to finish for M4:** 
+- Implement API endpoint authentication with key for each microservice
+
+**BEFORE SUBMISSION: Achievement report for Milestone 3:**
+- todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
 
 # Architecture Tactics - Availability
 todo: (1) include your check list, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) and how you plan to test whether your quality attribute objective will be met.
