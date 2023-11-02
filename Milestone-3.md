@@ -113,7 +113,17 @@ b) successfully read url then proceeds into the state for compiling data
 - The compiling data state is where the four cities are available to compile for the map. 
 - then all on of the four cities is chosen after data is compiled.
 - Then Render html response for the chosen area
-- when done with html response back to idle/waiting state (start)   
+- when done with html response back to idle/waiting state (start)
+
+## User Management State Model Diagram
+
+TODO:Update image path after commit to dev/main
+
+![image](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/UserManage_SM.drawio.png)
+
+### Description
+
+TODO
 
 # Activity Model
 todo: include the Activity Diagrams. Please add a textual explanation (not just the diagram).
