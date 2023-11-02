@@ -153,7 +153,7 @@ Flow:
 
 TODO: Update path after merge with dev or main branch
 
-![User Management AFD](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/Assets/UserManage_AFD.drawio.png)
+![User Management AFD](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/UserManage_AFD.drawio.png)
 
 ### Description
 
