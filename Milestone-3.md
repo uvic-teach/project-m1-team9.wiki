@@ -139,6 +139,22 @@ Flow:
 4. `Generate map`: JavaScript in the HTML template generates a map with the given coordinates using the Leaflet library.
 5. `Return HTML response`: The HTML is compiled and sent back to the requester.
 
+## User Management Activity Flow Diagram
+
+TODO: Update path after merge with dev or main branch
+
+![User Management AFD](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/Assets/UserManage_AFD.drawio.png)
+
+### Description
+
+Actions:
+
+TODO:
+
+Flow:
+
+TODO:
+
 # Contributions
 
 * **Brendon Waters** - Scrum board management, issue management, wiki management, user management dev
