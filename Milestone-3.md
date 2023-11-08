@@ -13,13 +13,21 @@ Planned parts to finish for M3:
 - Simple continuous queue implementation.
 - User object definition.
 - If user has an email we send an email when they pop off the queue.
+- (Implement "factory" design pattern)
+- (Create mock ED Queue to gives a patients queue position at from the ED's queue)
+- (Send patient a notification when they reach the front of the ED's queue)
 
 Planned parts to finish for M4:
 - Add additional queues or implement priority queue system.
 - Create user objects as needed, based on information from database/User management team
+- (Add handling for different priority queues from ED based on triage)
 
 BEFORE SUBMISSION: Achievement report for Milestone 3:
 - todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
+- (Implemented mock ED Queue as stated above.  We had intended to create the queues and run them ourselves, but we instead decided to use the position of the user int he ED's queue)
+- (Implemented "factory design pattern)
+- (Implemented email service based on patient's position in ED Queue)
+- (Instead of implementing different priority queues in our microservice, the queues would belong to the ED and therefore must be mocked instead of implemented)
 
 **User Management Incremental Construction**
 Planned parts to finish for M3:
