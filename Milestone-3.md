@@ -64,7 +64,9 @@ BEFORE SUBMISSION: Achievement report for Milestone 3:
 todo: (1) include your check list, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) and how you plan to test whether your quality attribute objective will be met.
 ## Architecture Tactics - Availability Checklist
 
+**Notifications Architecture Tactics**
 
+**User Management Architecture Tactics**
 
 **Maps Architecture Tactics**
 Selected Architecture Tactics
@@ -80,11 +82,21 @@ The Plan to test if your QA objective will be met
 ![image](https://github.com/uvic-teach/project-m1-team9/assets/145617503/80e3abfd-8020-4639-bcd2-e0533ade8e48)
 - Image of the Google cloud App Engine Monitoring a response latency and where other metrics will be taken to test  
 
-**
-
 ***
 
 # Design Patterns
+
+**Notifications Design Pattern**
+
+todo: explain pattern, give rationale for choice, and describe implementation.
+
+.
+
+**User Management Design Pattern**
+
+todo: explain pattern, give rationale for choice, and describe implementation.
+
+.
 
 **Maps Design Pattern**
 
@@ -141,10 +153,31 @@ class MapView:
 
 # State Models
 
+**Notifications State Model Diagram**
+
+todo: link image
+
+Description:
+- todo
+
+.
+
+**User Management State Model Diagram**
+
+TODO: Update image path after commit to dev/main
+
+![image](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/UserManage_SM.drawio.png)
+
+Description:
+- todo
+
+.
+
 **Maps State Model Diagram**
+
 ![image](https://github.com/uvic-teach/project-m1-team9/assets/145617503/7542ff4a-5b11-499a-9139-a1cadae2589a)
 
-Description
+Description:
 - Starts: The starting state is in a waiting state
 - The next state is the get request sent in by the user to take it out of the idle state
 - Next state is reading the url to boot up the web interface
@@ -156,20 +189,40 @@ b) successfully read url then proceeds into the state for compiling data
 - Then Render html response for the chosen area
 - when done with html response back to idle/waiting state (start)
 
-**User Management State Model Diagram**
-
-TODO:Update image path after commit to dev/main
-
-![image](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/UserManage_SM.drawio.png)
-
-Description
-
-TODO
-
 ***
 
 # Activity Model
 todo: include the Activity Diagrams. Please add a textual explanation (not just the diagram).
+
+**Notifications Activity Flow Diagram**
+
+todo: Update path after merge with dev or main branch
+
+Description: todo
+
+Actions:
+- todo
+
+Flow:
+- todo
+
+.
+
+**User Management Activity Flow Diagram**
+
+todo: Update path after merge with dev or main branch
+
+![User Management AFD](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/UserManage_AFD.drawio.png)
+
+Description: todo
+
+Actions:
+- todo
+
+Flow:
+- todo
+
+.
 
 **Maps Activity Flow Diagram**
 
@@ -191,22 +244,6 @@ Flow:
 3. `Gather context`: `get_context_data()` retrieves relevant coordinate data and passes it into the HTML template.
 4. `Generate map`: JavaScript in the HTML template generates a map with the given coordinates using the Leaflet library.
 5. `Return HTML response`: The HTML is compiled and sent back to the requester.
-
-**User Management Activity Flow Diagram**
-
-TODO: Update path after merge with dev or main branch
-
-![User Management AFD](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/UserManage_AFD.drawio.png)
-
-Description
-
-Actions:
-
-TODO:
-
-Flow:
-
-TODO:
 
 ***
 
