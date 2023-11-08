@@ -1,7 +1,11 @@
 # Incremental Construction
-todo: briefly describe how we're using the scrum board / issues / tasks.
+Using Github's scrum board found under the Projects tab, we have developed and organized key issues to the development of our service. With Milestone 3 and 4 behaving similarly to sprints, we've split our scrum board between three "views" - one for Maps, User Management, and Notifications, respectively. Each view is configured to only display issue tickets with the corresponding microservice tag.
 
-todo: describe the construction goals for the two sprints (Milestone 3 and Milestone 4). Before submission, report what was achieved in terms of the Milestone 3 goals and which adjustments you had to make to Milestone 4 goals (if any). Be prepared to demo your Milestone 3 result in the lab.
+Generally speaking, Milestone 3 has been dedicated to refinement and proper implementation of features. This has involved mocking required external resources, as well as refining the code to better reflect our goals.
+
+Milestone 4 has been left with issues of overall integration between microservices, the development of mocked microservice "Virtual Triage", and the development of non-essential yet valuable features.
+
+todo: Before submission, report what was achieved in terms of the Milestone 3 goals and which adjustments you had to make to Milestone 4 goals (if any). Be prepared to demo your Milestone 3 result in the lab.
 
 ## Notifications Incremental Construction
 **Planned parts to finish for M3:** 
