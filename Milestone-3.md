@@ -251,9 +251,9 @@ Flow:
 # Contributions
 
 * **Brendon Waters** - Scrum board management, issue management, wiki management, user management dev
-* **Brendan Wadey** - Notification diagrams, scrum board management, wiki management
-* **MacKenzie Larsen** - Notification dev lead
-* **Albert Gorenstein** - Notification development, notification diagrams
+* **Brendan Wadey** - Notification AF and SM diagrams, scrum board management, wiki management
+* **MacKenzie Larsen** - Notification dev lead, issue management
+* **Albert Gorenstein** - Notification dev, issue management
 * **Stephen Neale** - Maps development, maps CI/CD development, scrum board management, maps activity diagram, maps design pattern writeup/implementation
 * **Josh Sheehan** - Maps development, Map state model diagram, map architecture tactics 
 * **Robbie Thomlinson** - User management dev 
