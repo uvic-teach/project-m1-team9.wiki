@@ -7,9 +7,10 @@ Milestone 4 has been left with issues of overall integration between microservic
 
 todo: Before submission, report what was achieved in terms of the Milestone 3 goals and which adjustments you had to make to Milestone 4 goals (if any). Be prepared to demo your Milestone 3 result in the lab.
 
-
+.
 
 **Notifications Incremental Construction**
+
 Planned parts to finish for M3:
 - Simple continuous queue implementation.
 - User object definition.
@@ -30,9 +31,10 @@ BEFORE SUBMISSION: Achievement report for Milestone 3:
 - (Implemented email service based on patient's position in ED Queue)
 - (Instead of implementing different priority queues in our microservice, the queues would belong to the ED and therefore must be mocked instead of implemented)
 
-
+.
 
 **User Management Incremental Construction**
+
 Planned parts to finish for M3:
 - Implement API endpoint to add new user
 - Implement API endpoint to update existing user (e.g. nearest/preferred ED)
@@ -43,9 +45,10 @@ Planned parts to finish for M4:
 BEFORE SUBMISSION: Achievement report for Milestone 3:
 - todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
 
-
+.
 
 **Maps Incremental Construction**
+
 Planned parts to finish for M3:
 - todo
 
