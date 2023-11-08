@@ -69,6 +69,7 @@ todo: (1) include your check list, (2) the architecture tactic you selected, (3)
 **User Management Architecture Tactics**
 
 **Maps Architecture Tactics**
+
 Selected Architecture Tactics
 - Management of Resources 
 
