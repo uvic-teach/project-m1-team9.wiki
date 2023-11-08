@@ -62,7 +62,6 @@ BEFORE SUBMISSION: Achievement report for Milestone 3:
 
 # Architecture Tactics - Availability
 todo: (1) include your check list, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) and how you plan to test whether your quality attribute objective will be met.
-## Architecture Tactics - Availability Checklist
 
 **Notifications Architecture Tactics**
 
