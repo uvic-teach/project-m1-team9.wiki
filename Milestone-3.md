@@ -7,8 +7,9 @@ Milestone 4 has been left with issues of overall integration between microservic
 
 todo: Before submission, report what was achieved in terms of the Milestone 3 goals and which adjustments you had to make to Milestone 4 goals (if any). Be prepared to demo your Milestone 3 result in the lab.
 
-**Notifications Incremental Construction**
 
+
+**Notifications Incremental Construction**
 Planned parts to finish for M3:
 - Simple continuous queue implementation.
 - User object definition.
@@ -29,6 +30,8 @@ BEFORE SUBMISSION: Achievement report for Milestone 3:
 - (Implemented email service based on patient's position in ED Queue)
 - (Instead of implementing different priority queues in our microservice, the queues would belong to the ED and therefore must be mocked instead of implemented)
 
+
+
 **User Management Incremental Construction**
 Planned parts to finish for M3:
 - Implement API endpoint to add new user
@@ -40,11 +43,25 @@ Planned parts to finish for M4:
 BEFORE SUBMISSION: Achievement report for Milestone 3:
 - todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
 
+
+
+**Maps Incremental Construction**
+Planned parts to finish for M3:
+- todo
+
+Planned parts to finish for M4:
+- todo
+
+BEFORE SUBMISSION: Achievement report for Milestone 3:
+- todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
+
 ***
 
 # Architecture Tactics - Availability
 todo: (1) include your check list, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) and how you plan to test whether your quality attribute objective will be met.
 ## Architecture Tactics - Availability Checklist
+
+
 
 **Maps Architecture Tactics**
 Selected Architecture Tactics
@@ -59,6 +76,8 @@ The Plan to test if your QA objective will be met
 - The plan to test our QA objective is to use the google tool "google cloud App engine Monitoring" to see every the response latencies.  
 ![image](https://github.com/uvic-teach/project-m1-team9/assets/145617503/80e3abfd-8020-4639-bcd2-e0533ade8e48)
 - Image of the Google cloud App Engine Monitoring a response latency and where other metrics will be taken to test  
+
+**
 
 ***
 
