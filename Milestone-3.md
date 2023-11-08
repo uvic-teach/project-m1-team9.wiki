@@ -7,33 +7,38 @@ Milestone 4 has been left with issues of overall integration between microservic
 
 todo: Before submission, report what was achieved in terms of the Milestone 3 goals and which adjustments you had to make to Milestone 4 goals (if any). Be prepared to demo your Milestone 3 result in the lab.
 
-## Notifications Incremental Construction
-**Planned parts to finish for M3:** 
+***
+
+**Notifications Incremental Construction**
+
+Planned parts to finish for M3:
 - Simple continuous queue implementation.
 - User object definition.
 - If user has an email we send an email when they pop off the queue.
 
-**Planned parts to finish for M4:** 
+Planned parts to finish for M4:
 - Add additional queues or implement priority queue system.
 - Create user objects as needed, based on information from database/User management team
 
-**BEFORE SUBMISSION: Achievement report for Milestone 3:**
+BEFORE SUBMISSION: Achievement report for Milestone 3:
 - todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
 
-## User Management Incremental Construction
-**Planned parts to finish for M3:** 
-- Implement API endpoint to add new user
-- Imlement API endpoint to update existing user (e.g. nearest/preffered ED)
+***
 
-**Planned parts to finish for M4:** 
+**User Management Incremental Construction**
+Planned parts to finish for M3:
+- Implement API endpoint to add new user
+- Implement API endpoint to update existing user (e.g. nearest/preferred ED)
+
+Planned parts to finish for M4:
 - Implement API endpoint authentication with key for each microservice
 
-**BEFORE SUBMISSION: Achievement report for Milestone 3:**
+BEFORE SUBMISSION: Achievement report for Milestone 3:
 - todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
 
 # Architecture Tactics - Availability
 todo: (1) include your check list, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) and how you plan to test whether your quality attribute objective will be met.
-### Architecture Tactics - Availability Checklist
+## Architecture Tactics - Availability Checklist
 
 ## Maps Architecture Tactics
 Selected Architecture Tactics
