@@ -172,7 +172,11 @@ TODO: Update image path after commit to dev/main
 ![image](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/UserManage_SM.drawio.png)
 
 Description:
-- todo
+- The service is initiated when a request is recieved. Requests are recieved through a REST API.
+- Requests are routed into one of two different request handlers: user registration or user information retrieval.
+- In either request handler, the service will perform SQL queries to accomplish the requests need.
+- If an error is encountered during either proccess, an error handler will complete the proccess and return related information to the requester.
+- Upon successful completion, a response is constructed and returned to the requester.
 
 .
 
@@ -217,13 +221,23 @@ todo: Update path after merge with dev or main branch
 
 ![User Management AFD](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/UserManage_AFD.drawio.png)
 
-Description: todo
+Description:
 
 Actions:
-- todo
+- Request recieved: A request recieved through REST API
+- Register user: Register a user object in the database
+- Query user: Query user database by given criteria, for requested attributes
+- Invalid request: Initialize error handling
+- Error handling: Determine the error, formulate an appropriate response for the requester
+- Respond: Format the result of the activity as an HTTP response. Return this to the requester.
 
 Flow:
-- todo
+1. The activity is initialized when a request signal is recieved.  This request is recieved through a REST API.
+2. The request is routed into one of two flows: user registration or user querying.
+3. In the case of user registration, a user object is sent to the user registration component.
+4. In the case of user querying, the query is sent to the user querying componenent. Upon a succssfuly query, the user object is passed to the response proccess.
+5. If an error is encountered during either proccess, the invalid response proccess begins, and the error is appropriately handled and structured for a response.
+6. The proccess will always end with a response being formatted and sent to the requester.
 
 .
 
