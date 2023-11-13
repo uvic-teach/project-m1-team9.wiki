@@ -5,8 +5,6 @@ Generally speaking, Milestone 3 has been dedicated to refinement and proper impl
 
 Milestone 4 has been left with issues of overall integration between microservices, the development of mocked microservice "Virtual Triage", and the development of non-essential yet valuable features.
 
-todo: Before submission, report what was achieved in terms of the Milestone 3 goals and which adjustments you had to make to Milestone 4 goals (if any). Be prepared to demo your Milestone 3 result in the lab.
-
 .
 
 **Notifications Incremental Construction**
@@ -332,8 +330,8 @@ Flow:
 
 * **Brendon Waters** - Scrum board management, issue management, wiki management, user management dev
 * **Brendan Wadey** - Notification AF and SM diagrams, scrum board management, wiki management
-* **MacKenzie Larsen** - Notification dev lead, issue management
-* **Albert Gorenstein** - Notification dev, issue management
+* **MacKenzie Larsen** - Notification dev, issue management, design patterns
+* **Albert Gorenstein** - Notification dev, issue management, wiki (notif availability, inc.const.), mock_queue.py classes and simple main
 * **Stephen Neale** - Maps development, maps CI/CD development, scrum board management, maps activity diagram, maps design pattern writeup/implementation
 * **Josh Sheehan** - Maps development, Map state model diagram, map architecture tactics 
 * **Robbie Thomlinson** - User management dev 
