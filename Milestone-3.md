@@ -34,10 +34,11 @@ Planned parts to finish for M3:
 Planned parts to finish for M4:
 - Implement API endpoint authentication with key for each microservice
 
-BEFORE SUBMISSION: Achievement report for Milestone 3:
-- todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
+**Achievement Report M3 & Status Report for M4**
 
-.
+We successfully implemented the new endpoints for adding a new user, and for updating an existing user.
+
+This did not result in any changes to progressing on M4 Goals.
 
 **Maps Incremental Construction**
 
@@ -107,6 +108,71 @@ The Plan to test if your QA objective will be met
 ***
 
 **User Management Architecture Tactics**
+
+This section provides an overview of the architecture tactics applied in the User Management microservice, focusing on high availability, efficient resource management, and seamless integration with other services.
+
+*Tactics and Implementations:*
+
+**Allocation of Responsibility**
+
+- Functionality: Handles user authentication, data persistence, and API interactions.
+- Implementation: Clear separation of concerns within the service components.
+
+**Coordination Model**
+
+- Interaction: Coordinates with Maps and Notifications via RESTful APIs.
+- Method: Utilizes asynchronous communication for enhanced performance.
+
+**Data Model**
+
+- Structure: Employs a relational database model for structured and efficient data management.
+- Integrity: Ensures data integrity and supports efficient query operations.
+
+**Mapping Among Elements**
+
+- API Design: Ensures consistent mapping between service endpoints and database operations.
+- User Interface: Provides a consistent and intuitive API for external clients.
+
+**Binding Time Decisions**
+
+- Flexibility: Defers specific details like resource allocation for adaptability.
+- Configuration: Supports changes without significant code adjustments.
+
+
+**How the chosen tactics were manifested in design:**
+
+The architecture tactics chosen for the User Management microservice aim to ensure robustness, efficiency, and adaptability, aligning with our project's high standards. A majority of these architecture tactics are inherent to our development platform - Django.
+
+---
+
+**Maps Architecture Tactics**
+
+Selected Architecture Tactics
+- Management of Resources 
+
+How Chosen Tactics were Manifested in Design
+- Resource Allocation Policies: The map systems are focused on efficient allocation of the resources needed to run the map service
+- Resource monitoring: Monitor the programs resource usage and resource efficientcies 
+
+The Plan to test if your QA objective will be met
+- Our QA objection is to have a response Latency of under 5 seconds 
+- The plan to test our QA objective is to use the google tool "google cloud App engine Monitoring" to see every the response latencies.  
+![image](https://github.com/uvic-teach/project-m1-team9/assets/145617503/80e3abfd-8020-4639-bcd2-e0533ade8e48)
+- Image of the Google cloud App Engine Monitoring a response latency and where other metrics will be taken to test  
+
+***
+
+# Design Patterns
+
+**Notifications Design Pattern**
+
+todo: explain pattern, give rationale for choice, and describe implementation.
+
+The pattern implemented in the notification miscroservice is the Factory design pattern.  The idea here is that it is possible that different kinds of notifications could be sent via email in the future, so the parameters of the email, including text body, subject, and recipient are passed into the factory, and the function is created.  This is a simple and useful design pattern which made it a smart choice, especially as it allows for new notification types in the future.
+
+.
+
+**User Management Design Pattern**
 
 *Overview of the Active Record Pattern:*
 - **Integration of Data and Behavior**: This pattern merges database operations and business logic into a single entity, simplifying data management.
