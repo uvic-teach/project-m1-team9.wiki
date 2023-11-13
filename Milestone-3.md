@@ -58,9 +58,48 @@ BEFORE SUBMISSION: Achievement report for Milestone 3:
 
 # Architecture Tactics - Availability
 
-todo: (1) include your check list, (2) the architecture tactic you selected, (3) how this tactic is manifested in your design, and (4) and how you plan to test whether your quality attribute objective will be met.
-
 **Notifications Architecture Tactics**
+
+*Notification Availiablity Check List:*
+
+- **Allocation of Responsibility**:
+- Which units need to be highly availiable?: Sending notifications, notification service. If a patient is supposed to go to the ED, and they are waiting on us to tell them when to go, we must **always** tell them to go if a system failure occurs.
+- Who detects/repairs/prevents failures?: email_service.py
+- **Coordination Model**:
+- Who coordinates work under faulty conditions?: Lost connections: email_service.py
+- Who establishes repairs?: email_service.py will try to reconnect to lost ED_queue connections.
+- **Data Model**:
+- What data needs to be availiable?: Users contact information, queue status/logs.
+- What failures might arise from data unavailability/incorrectness?: Unreceived notifications, premature sending of notifications.
+- Can faulty data be ignored/cahced/recovered?: No/yes/yes
+- **Mapping Among Elements**:
+- Which artifacts my produce faults?: System architecture, test plans
+- Can we reconfigure artifacts?: Yes
+- How quickly?: Quickly, our microservice is pretty flat at the moment, we could reconfigure the architecture without too much effort.
+- **Resource Management**:
+- What resources need to be available?: Internet, phone services, gmail/google email service.
+- Can we predict unavailability: No, unfortunately. Unless the companies providing it tell us ahead of time, no.
+- **Binding Time**:
+- Does our availability plan work for all future variations to choose from?: I think so.
+- **Choice of Technology**:
+- Is our choice of programming language potentially adding faults?: I don't believe so. Python has robust memory management and we're likely not going to run into memory leaks or other potential availability issues because of it. Python has tons of librarys and plug-ins that we could use to potentially cover for each other in the case that one becomes faulty or stops being supported, so I believe it's a good choice.
+
+Selected Architecture Tactics
+- Exception detection/handling
+- Self test
+- Monitor
+
+How Chosen Tactics were Manifested in Design
+- Exception detection/handling: In multiple areas of the ED_list class in mock_queue.py, we've implemented code to handle exceptions in the case of faulty data, such as an incorrect key, not being handed the correct data, etc.
+- Self test: In mock_queue.py, we have a test() function at the bottom featuring code that could be ran and verified to test basic functiontionality which could be ran incrementally on a seperate thread to ensure the system is able to perform all of it's basic functions over time.
+- Monitor: We have our two components, mock_queue.py, and email_notification.py communicating with each other where the email_notification.py file pings the mock_queue.py, and we implemented this such that if the communication were to fail, we'd be able to tell immediately.
+
+The Plan to test if your QA objective will be met
+- Our QA objective is that we can still send notifications, even if the connection is lost between the ED and our notificaiton microservice. We plan to test this by force closing the mock_queue connection and seeing if our email_service still sends out the notifications.
+- Another QA objective would be to be able to shut down or disconnect the mock_queue.py and be able to restore it to a previous state. We would test this by checking the status before shutdown, and then rebooting it, and seeing if the two match.
+
+
+***
 
 **User Management Architecture Tactics**
 
