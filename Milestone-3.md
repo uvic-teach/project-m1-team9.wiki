@@ -271,9 +271,7 @@ Description:
 
 **User Management State Model Diagram**
 
-TODO: Update image path after commit to dev/main
-
-![image](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/UserManage_SM.drawio.png)
+![image](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_SM.drawio.png)
 
 Description:
 - The service is initiated when a request is recieved. Requests are recieved through a REST API.
@@ -302,7 +300,6 @@ b) successfully read url then proceeds into the state for compiling data
 ***
 
 # Activity Model
-todo: include the Activity Diagrams. Please add a textual explanation (not just the diagram).
 
 **Notifications Activity Flow Diagram**
 
@@ -329,9 +326,7 @@ Flow:
 
 **User Management Activity Flow Diagram**
 
-todo: Update path after merge with dev or main branch
-
-![User Management AFD](https://github.com/uvic-teach/project-m1-team9/blob/usermanagement/Assets/UserManage_AFD.drawio.png)
+![User Management AFD](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_AFD.drawio.png)
 
 Description:
 
@@ -378,15 +373,15 @@ Flow:
 
 ## Maps
 
-![Maps Demo](https://drive.google.com/file/d/1A-9L00NHgOUahW2y45HNOUOOX8aWe1En/view?usp=drive_link)
+[Maps Demo](https://drive.google.com/file/d/1A-9L00NHgOUahW2y45HNOUOOX8aWe1En/view?usp=drive_link)
 
 ## User Management
 
-![User Management Demo](https://drive.google.com/file/d/1C8v3QjjrESHTxvnVEXAUTwP9-JEOpSCV/view?usp=drive_link)
+[User Management Demo](https://drive.google.com/file/d/1C8v3QjjrESHTxvnVEXAUTwP9-JEOpSCV/view?usp=drive_link)
 
 ## Notifications
 
-![Notifications Demo](https://drive.google.com/file/d/1iRaLoP5Ngpq58ttVLhI83FcbJwrOm8Oc/view?usp=drive_link)
+[Notifications Demo](https://drive.google.com/file/d/1iRaLoP5Ngpq58ttVLhI83FcbJwrOm8Oc/view?usp=drive_link)
 
 # Contributions
 
