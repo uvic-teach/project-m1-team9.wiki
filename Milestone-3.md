@@ -68,6 +68,35 @@ todo: (1) include your check list, (2) the architecture tactic you selected, (3)
 
 **User Management Architecture Tactics**
 
+*Overview of the Active Record Pattern:*
+- **Integration of Data and Behavior**: This pattern merges database operations and business logic into a single entity, simplifying data management.
+- **Ease of Data Operations**: It enables us to handle Create, Read, Update, and Delete (CRUD) operations more efficiently, reducing the need for complex SQL queries.
+- **Adopted in ORM Frameworks**: This approach is particularly effective in Object-Relational Mapping (ORM) systems like Django, which we are using for our project.
+
+*Application in our CustomUser Model:*
+1. **CustomUser Model as a Database Representation**:
+   - Our `CustomUser` model in Django represents a table in our database, where each instance corresponds to a user's record.
+   - This model includes unique attributes, such as Personal Health Number (PHN), name, date of birth, address, and email.
+
+2. **Retaining User Information from the Provincial Medical System**:
+   - We do not validate the PHN or other user information internally. Instead, we rely on the provincial medical system's authentication API.
+   - Each time a user accesses our system, we update their information based on the latest data provided by the provincial medical system.
+
+3. **User Data Management via Django ORM**:
+   - When a user registers with their PHN through the provincial system, we create and store their data in our system using Django's ORM, which simplifies database interactions.
+
+4. **API Endpoints for User Information**:
+   - We have developed API endpoints that allow for the creation of new users and the retrieval of existing user information.
+   - These endpoints enable other teams, such as Maps and Notifications, to access required user data like email or location.
+
+5. **Future Goal: Enhanced Session and State Management**:
+   - As a potential future enhancement, we aim to improve how our application manages user sessions and states. This would involve keeping track of logged-in users more effectively, potentially allowing for more personalized and secure user experiences.
+
+
+
+By using the Active Record Pattern in our Django-based project, we're ensuring efficient and streamlined user data management. This methodology aligns with modern web development best practices and supports our commitment to maintaining a robust and maintainable application infrastructure.
+
+---
 **Maps Architecture Tactics**
 
 Selected Architecture Tactics
