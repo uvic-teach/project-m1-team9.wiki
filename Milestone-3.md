@@ -15,21 +15,17 @@ Planned parts to finish for M3:
 - Simple continuous queue implementation.
 - User object definition.
 - If user has an email we send an email when they pop off the queue.
-- (Implement "factory" design pattern)
-- (Create mock ED Queue to gives a patients queue position at from the ED's queue)
-- (Send patient a notification when they reach the front of the ED's queue)
+- Implement "factory" design pattern (???)
 
 Planned parts to finish for M4:
 - Add additional queues or implement priority queue system.
-- Create user objects as needed, based on information from database/User management team
-- (Add handling for different priority queues from ED based on triage)
+- Create user objects as needed, based on information from database/User management team (factory design pattern)
 
 BEFORE SUBMISSION: Achievement report for Milestone 3:
 - todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
-- (Implemented mock ED Queue as stated above.  We had intended to create the queues and run them ourselves, but we instead decided to use the position of the user int he ED's queue)
-- (Implemented "factory design pattern)
-- (Implemented email service based on patient's position in ED Queue)
-- (Instead of implementing different priority queues in our microservice, the queues would belong to the ED and therefore must be mocked instead of implemented)
+- We created a simple continuous queue, in mock_queue.py, using a to be treated list (TBTL) and a queue. The TBTL is for patients who are at the top of the queue and are ready to be treated as they show up to the ED, so that's where we keep patients until they are sent notifications. After a patient is sent a notification, we then "kick" them from the TBTL, freeing up space and allowing us to bring in a new patient from the queue into the TBTL. 
+- The user object definition was completed for this milestone. We had an idea of what a user should be, but we didn't get around to actually creating a user class, and instead used a dictionary to define our users. Dictionaries are still powerful tools and will allow us a lot of the functionality we're looking for from a user class. The issue however, is that dictionaries are not as secure, lack defined structure, lack maintainibility, and over all are just not as good of an idea to use long term. For milestone 4 we've now added a user class creation goal to actually define and implement a class object and store those user class objects in our system instead of dictionaries.
+- "If user has an email we send an email when they pop off the queue.
 
 .
 
