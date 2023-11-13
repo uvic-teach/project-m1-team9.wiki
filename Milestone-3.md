@@ -13,7 +13,6 @@ Planned parts to finish for M3:
 - Simple continuous queue implementation.
 - User object definition.
 - If user has an email we send an email when they pop off the queue.
-- Implement "factory" design pattern (???)
 
 Planned parts to finish for M4:
 - Add additional queues or implement priority queue system.
@@ -22,8 +21,7 @@ Planned parts to finish for M4:
 Achievement report for Milestone 3:
 - We created a simple continuous queue, in mock_queue.py, using a to be treated list (TBTL) and a queue. The TBTL is for patients who are at the top of the queue and are ready to be treated as they show up to the ED, so that's where we keep patients until they are sent notifications. After a patient is sent a notification, we then "kick" them from the TBTL, freeing up space and allowing us to bring in a new patient from the queue into the TBTL. 
 - The user object definition was completed for this milestone. We had an idea of what a user should be, but we didn't get around to actually creating a user class, and instead used a dictionary to define our users. Dictionaries are still powerful tools and will allow us a lot of the functionality we're looking for from a user class. The issue however, is that dictionaries are not as secure, lack defined structure, lack maintainibility, and over all are just not as good of an idea to use long term. For milestone 4 we've now added a user class creation goal to actually define and implement a class object and store those user class objects in our system instead of dictionaries.
-- todo: "If user has an email we send an email when they pop off the queue.
-- todo: Talk about factory design pattern? Or just delete this? I think delete this.
+- Brendan linked the email_service.py file with mock_queue.py and implemented functionality where the queue would put users into the TBTL list, and the email_service.py component could request information on if a specific name was listed in the TBTL list. If it was it would send a notification. For milestone4, we could have two way communication implemented, however at the moment we just check on the queue over an interval of time for updates. If the user doesn't have an email, the email_service.py throws an error, that we aren't handling yet, which was an oversight we didn't catch until late into our implementation. We will fix that for m4 and potentially add a more modular structure where we decouple our email service from our monitoring functionality.
 
 .
 
