@@ -77,10 +77,10 @@ BEFORE SUBMISSION: Achievement report for Milestone 3:
 **Data Model**:
 - What data needs to be availiable?: Users contact information, queue status/logs.
 - What failures might arise from data unavailability/incorrectness?: Unreceived notifications, premature sending of notifications.
-- Can faulty data be ignored/cahced/recovered?: No/yes/yes
+- Can faulty data be ignored/cached/recovered?: No/yes/yes
 
 **Mapping Among Elements**:
-- Which artifacts my produce faults?: System architecture, test plans
+- Which artifacts may produce faults?: System architecture, test plans
 - Can we reconfigure artifacts?: Yes
 - How quickly?: Quickly, our microservice is pretty flat at the moment, we could reconfigure the architecture without too much effort.
 
@@ -89,7 +89,7 @@ BEFORE SUBMISSION: Achievement report for Milestone 3:
 - Can we predict unavailability: No, unfortunately. Unless the companies providing it tell us ahead of time, no.
 
 **Binding Time**:
-- Does our availability plan work for all future variations to choose from?: I think so.
+- Does our availability plan work for all future variations to choose from?: Yes.
 
 **Choice of Technology**:
 - Is our choice of programming language potentially adding faults?: I don't believe so. Python has robust memory management and we're likely not going to run into memory leaks or other potential availability issues because of it. Python has tons of librarys and plug-ins that we could use to potentially cover for each other in the case that one becomes faulty or stops being supported, so I believe it's a good choice.
