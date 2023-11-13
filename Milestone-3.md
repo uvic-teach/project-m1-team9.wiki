@@ -228,7 +228,7 @@ todo: include the Activity Diagrams. Please add a textual explanation (not just 
 
 **Notifications Activity Flow Diagram**
 
-todo: Update path after merge with dev or main branch
+![Notifications Activity Flow Diagram](https://github.com/uvic-teach/project-m1-team9/blob/cfc8e293b063dd8295d4d2bde133017aa647f617/Assets/M3/Notification_AFD.drawio.png)
 
 Description: todo
 
