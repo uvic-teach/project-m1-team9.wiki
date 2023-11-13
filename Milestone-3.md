@@ -5,7 +5,6 @@ Generally speaking, Milestone 3 has been dedicated to refinement and proper impl
 
 Milestone 4 has been left with issues of overall integration between microservices, the development of mocked microservice "Virtual Triage", and the development of non-essential yet valuable features.
 
-.
 
 **Notifications Incremental Construction**
 
@@ -23,7 +22,6 @@ Achievement report for Milestone 3:
 - The user object definition was completed for this milestone. We had an idea of what a user should be, but we didn't get around to actually creating a user class, and instead used a dictionary to define our users. Dictionaries are still powerful tools and will allow us a lot of the functionality we're looking for from a user class. The issue however, is that dictionaries are not as secure, lack defined structure, lack maintainibility, and over all are just not as good of an idea to use long term. For milestone 4 we've now added a user class creation goal to actually define and implement a class object and store those user class objects in our system instead of dictionaries.
 - Brendan linked the email_service.py file with mock_queue.py and implemented functionality where the queue would put users into the TBTL list, and the email_service.py component could request information on if a specific name was listed in the TBTL list. If it was it would send a notification. For milestone4, we could have two way communication implemented, however at the moment we just check on the queue over an interval of time for updates. If the user doesn't have an email, the email_service.py throws an error, that we aren't handling yet, which was an oversight we didn't catch until late into our implementation. We will fix that for m4 and potentially add a more modular structure where we decouple our email service from our monitoring functionality.
 
-.
 
 **User Management Incremental Construction**
 
@@ -68,39 +66,45 @@ BEFORE SUBMISSION: Achievement report for Milestone 3:
 
 *Notification Availiablity Check List:*
 
-- **Allocation of Responsibility**:
+**Allocation of Responsibility**:
 - Which units need to be highly availiable?: Sending notifications, notification service. If a patient is supposed to go to the ED, and they are waiting on us to tell them when to go, we must **always** tell them to go if a system failure occurs.
 - Who detects/repairs/prevents failures?: email_service.py
-- **Coordination Model**:
+
+**Coordination Model**:
 - Who coordinates work under faulty conditions?: Lost connections: email_service.py
 - Who establishes repairs?: email_service.py will try to reconnect to lost ED_queue connections.
-- **Data Model**:
+
+**Data Model**:
 - What data needs to be availiable?: Users contact information, queue status/logs.
 - What failures might arise from data unavailability/incorrectness?: Unreceived notifications, premature sending of notifications.
 - Can faulty data be ignored/cahced/recovered?: No/yes/yes
-- **Mapping Among Elements**:
+
+**Mapping Among Elements**:
 - Which artifacts my produce faults?: System architecture, test plans
 - Can we reconfigure artifacts?: Yes
 - How quickly?: Quickly, our microservice is pretty flat at the moment, we could reconfigure the architecture without too much effort.
-- **Resource Management**:
+
+**Resource Management**:
 - What resources need to be available?: Internet, phone services, gmail/google email service.
 - Can we predict unavailability: No, unfortunately. Unless the companies providing it tell us ahead of time, no.
-- **Binding Time**:
+
+**Binding Time**:
 - Does our availability plan work for all future variations to choose from?: I think so.
-- **Choice of Technology**:
+
+**Choice of Technology**:
 - Is our choice of programming language potentially adding faults?: I don't believe so. Python has robust memory management and we're likely not going to run into memory leaks or other potential availability issues because of it. Python has tons of librarys and plug-ins that we could use to potentially cover for each other in the case that one becomes faulty or stops being supported, so I believe it's a good choice.
 
-Selected Architecture Tactics
+*Selected Architecture Tactics*
 - Exception detection/handling
 - Self test
 - Monitor
 
-How Chosen Tactics were Manifested in Design
+How Chosen Tactics were Manifested in Design:
 - Exception detection/handling: In multiple areas of the ED_list class in mock_queue.py, we've implemented code to handle exceptions in the case of faulty data, such as an incorrect key, not being handed the correct data, etc.
 - Self test: In mock_queue.py, we have a test() function at the bottom featuring code that could be ran and verified to test basic functiontionality which could be ran incrementally on a seperate thread to ensure the system is able to perform all of it's basic functions over time.
 - Monitor: We have our two components, mock_queue.py, and email_notification.py communicating with each other where the email_notification.py file pings the mock_queue.py, and we implemented this such that if the communication were to fail, we'd be able to tell immediately.
 
-The Plan to test if your QA objective will be met
+The Plan to test if your QA objective will be met:
 - Our QA objective is that we can still send notifications, even if the connection is lost between the ED and our notificaiton microservice. We plan to test this by force closing the mock_queue connection and seeing if our email_service still sends out the notifications.
 - Another QA objective would be to be able to shut down or disconnect the mock_queue.py and be able to restore it to a previous state. We would test this by checking the status before shutdown, and then rebooting it, and seeing if the two match.
 
@@ -166,11 +170,7 @@ The Plan to test if your QA objective will be met
 
 **Notifications Design Pattern**
 
-todo: explain pattern, give rationale for choice, and describe implementation.
-
 The pattern implemented in the notification miscroservice is the Factory design pattern.  The idea here is that it is possible that different kinds of notifications could be sent via email in the future, so the parameters of the email, including text body, subject, and recipient are passed into the factory, and the function is created.  This is a simple and useful design pattern which made it a smart choice, especially as it allows for new notification types in the future.
-
-.
 
 **User Management Design Pattern**
 
@@ -201,38 +201,6 @@ The pattern implemented in the notification miscroservice is the Factory design 
 
 
 By using the Active Record Pattern in our Django-based project, we're ensuring efficient and streamlined user data management. This methodology aligns with modern web development best practices and supports our commitment to maintaining a robust and maintainable application infrastructure.
-
----
-**Maps Architecture Tactics**
-
-Selected Architecture Tactics
-- Management of Resources 
-
-How Chosen Tactics were Manifested in Design
-- Resource Allocation Policies: The map systems are focused on efficient allocation of the resources needed to run the map service
-- Resource monitoring: Monitor the programs resource usage and resource efficiencies. 
-
-The Plan to test if your QA objective will be met
-- Our QA objective is to have a response latency of under 5 seconds to the micro-service. 
-- The plan to test our QA objective is to use the google tool "google cloud App engine Monitoring" to see every request response latency.  
-![image](https://github.com/uvic-teach/project-m1-team9/assets/145617503/80e3abfd-8020-4639-bcd2-e0533ade8e48)
-- Image of the Google cloud App Engine Monitoring a response latency and where other metrics will also be observed.  
-
-***
-
-# Design Patterns
-
-**Notifications Design Pattern**
-
-The pattern implemented in the notification miscroservice is the Factory design pattern.  The idea here is that it is possible that different kinds of notifications could be sent via email in the future, so the parameters of the email, including text body, subject, and recipient are passed into the factory, and the function is created.  This is a simple and useful design pattern which made it a smart choice, especially as it allows for new notification types in the future.
-
-.
-
-**User Management Design Pattern**
-
-todo: explain pattern, give rationale for choice, and describe implementation.
-
-.
 
 **Maps Design Pattern**
 
@@ -286,6 +254,7 @@ class MapView:
 ```
 
 ***
+---
 
 # State Models
 
