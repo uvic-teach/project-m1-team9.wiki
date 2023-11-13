@@ -42,13 +42,22 @@ BEFORE SUBMISSION: Achievement report for Milestone 3:
 **Maps Incremental Construction**
 
 Planned parts to finish for M3:
-- todo
+- A Django webpage with logic to parse ED coordinate spreadsheets.
+- Proof of concept passing coordinate data as a list from Python into HTML/JS.
+- A basic interactive map displaying the downtown Victoria area.
+- CI tests and CD automation of the webpage to Google Cloud.
 
 Planned parts to finish for M4:
-- todo
+- Using the design strategy of M3, implement logic to change the maps starting location based on the URL-provided data.
+- Add markers on the map for each of the parsed ED coordinates.
+- Mock a current ED load parameter to be displayed on each of the markers.
 
 BEFORE SUBMISSION: Achievement report for Milestone 3:
-- todo: Report what was achieved in terms of the milestone 3 goals and which adjustments you had to make to milestone 4 goals (if any)
+- We created a python script to scrape ED location data off of BC.gov into a CSV, which gets parsed by the Django web page for ED coordinate data. 
+- Implemented logic to pass the parsed coordinate data into Django's HTML template for printing, as well as the JS scripts for data manipulation and marker placement for the map.
+- Utilized the Leaflet library to embed an interactive map over the downtown Victoria area, with a single example marker and message. 
+- CI tests were created to ensure basic service stability.
+- CD workflows were also implemented to automatically deploy finalized pushes to `main` to a Google Cloud app engine environment.
 
 ***
 
@@ -135,13 +144,13 @@ Selected Architecture Tactics
 
 How Chosen Tactics were Manifested in Design
 - Resource Allocation Policies: The map systems are focused on efficient allocation of the resources needed to run the map service
-- Resource monitoring: Monitor the programs resource usage and resource efficientcies 
+- Resource monitoring: Monitor the programs resource usage and resource efficiencies. 
 
 The Plan to test if your QA objective will be met
-- Our QA objection is to have a response Latency of under 5 seconds 
-- The plan to test our QA objective is to use the google tool "google cloud App engine Monitoring" to see every the response latencies.  
+- Our QA objective is to have a response latency of under 5 seconds to the micro-service. 
+- The plan to test our QA objective is to use the google tool "google cloud App engine Monitoring" to see every request response latency.  
 ![image](https://github.com/uvic-teach/project-m1-team9/assets/145617503/80e3abfd-8020-4639-bcd2-e0533ade8e48)
-- Image of the Google cloud App Engine Monitoring a response latency and where other metrics will be taken to test  
+- Image of the Google cloud App Engine Monitoring a response latency and where other metrics will also be observed.  
 
 ***
 
