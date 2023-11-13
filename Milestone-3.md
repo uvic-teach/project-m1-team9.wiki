@@ -371,15 +371,15 @@ Flow:
 ***
 # Team Demos
 
-## Maps
+**Maps**
 
 [Maps Demo](https://drive.google.com/file/d/1A-9L00NHgOUahW2y45HNOUOOX8aWe1En/view?usp=drive_link)
 
-## User Management
+**User Management**
 
 [User Management Demo](https://drive.google.com/file/d/1C8v3QjjrESHTxvnVEXAUTwP9-JEOpSCV/view?usp=drive_link)
 
-## Notifications
+**Notifications**
 
 [Notifications Demo](https://drive.google.com/file/d/1iRaLoP5Ngpq58ttVLhI83FcbJwrOm8Oc/view?usp=drive_link)
 
