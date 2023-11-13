@@ -219,7 +219,10 @@ class MapView:
 ![image](https://github.com/uvic-teach/project-m1-team9/blob/cfc8e293b063dd8295d4d2bde133017aa647f617/Assets/M3/Notification_SM.drawio.png)
 
 Description:
-- todo
+- The Notifications State Machine is a perpetual one, where once it is deployed exists continually.
+- The Idle state is reached whenever the list of patients awaiting a MISTER ED notification is empty. It's only transition is when a user (or multiple users) are added to the notification system.
+- The Polling state goes through all patients awaiting a notification. Notably, the self-transition is NOT an internal one, as when a new user is added, it is important to reset polling in order to update the polling list with new users.
+- The Sending Notification state is entered when a poll returns a user which needs a notification, i.e. their remaining queue time is less then their transit time + a safety buffer. This state quickly sends out the email notification, then transitions back to Polling.
 
 .
 
@@ -263,13 +266,23 @@ todo: include the Activity Diagrams. Please add a textual explanation (not just 
 
 ![Notifications Activity Flow Diagram](https://github.com/uvic-teach/project-m1-team9/blob/cfc8e293b063dd8295d4d2bde133017aa647f617/Assets/M3/Notification_AFD.drawio.png)
 
-Description: todo
+Description:
 
 Actions:
-- todo
+- Notification Request: a signal sent by the Virtual Triage microservice, indicating a new user needs a notification.
+- Receive Request: Action related to logic in handling the request signal.
+- Poll Designated ED's queue: An encompassing action which polls the ED related to the notification
+- Request ED Status: Request signal sent to external ED system.
+- Estimate Remaining Time: Depending on implementation, determines how long the user has to wait.
+- Send Notification: Via GMail API, sends notification to target patient.
 
 Flow:
-- todo
+1. A signal is sent by Virtual Triage, starting a copy of the AFD for the associated user.
+2. The request is Received, information is packaged according to implementation logic.
+3. The system sends a request to the associated ED for the status of the patient within their Queue.
+4. Based on their response, the Remaining Time is estimated.
+5. In the event the remaining wait time is larger then their transit time, the flow loops back to step 3.
+6 In the event the remaining time is less than or equal to their transit time, the Send Notification activity runs, sending the notification email.
 
 .
 
@@ -282,7 +295,7 @@ todo: Update path after merge with dev or main branch
 Description:
 
 Actions:
-- Request recieved: A request recieved through REST API
+- Request received: A request received through REST API
 - Register user: Register a user object in the database
 - Query user: Query user database by given criteria, for requested attributes
 - Invalid request: Initialize error handling
@@ -290,12 +303,12 @@ Actions:
 - Respond: Format the result of the activity as an HTTP response. Return this to the requester.
 
 Flow:
-1. The activity is initialized when a request signal is recieved.  This request is recieved through a REST API.
+1. The activity is initialized when a request signal is received.  This request is received through a REST API.
 2. The request is routed into one of two flows: user registration or user querying.
 3. In the case of user registration, a user object is sent to the user registration component.
-4. In the case of user querying, the query is sent to the user querying componenent. Upon a succssfuly query, the user object is passed to the response proccess.
-5. If an error is encountered during either proccess, the invalid response proccess begins, and the error is appropriately handled and structured for a response.
-6. The proccess will always end with a response being formatted and sent to the requester.
+4. In the case of user querying, the query is sent to the user querying component. Upon a successful query, the user object is passed to the response process.
+5. If an error is encountered during either process, the invalid response process begins, and the error is appropriately handled and structured for a response.
+6. The process will always end with a response being formatted and sent to the requester.
 
 .
 
@@ -325,7 +338,7 @@ Flow:
 # Contributions
 
 * **Brendon Waters** - Scrum board management, issue management, wiki management, user management dev
-* **Brendan Wadey** - Notification AF and SM diagrams, scrum board management, wiki management
+* **Brendan Wadey** - Notification AF and SM diagrams & description, Notification dev, scrum board management, wiki management
 * **MacKenzie Larsen** - Notification dev, issue management, design patterns
 * **Albert Gorenstein** - Notification dev, issue management, wiki (notif availability, inc.const.), mock_queue.py classes and simple main
 * **Stephen Neale** - Maps development, maps CI/CD development, scrum board management, maps activity diagram, maps design pattern writeup/implementation
