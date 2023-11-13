@@ -183,7 +183,7 @@ class MapView:
 
 **Notifications State Model Diagram**
 
-![image](Assets/M3/Notification_SM.drawio.png)
+![image](https://github.com/uvic-teach/project-m1-team9/blob/cfc8e293b063dd8295d4d2bde133017aa647f617/Assets/M3/Notification_SM.drawio.png)
 
 Description:
 - todo
