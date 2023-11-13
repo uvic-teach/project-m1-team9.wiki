@@ -268,7 +268,6 @@ Description:
 - The Polling state goes through all patients awaiting a notification. Notably, the self-transition is NOT an internal one, as when a new user is added, it is important to reset polling in order to update the polling list with new users.
 - The Sending Notification state is entered when a poll returns a user which needs a notification, i.e. their remaining queue time is less then their transit time + a safety buffer. This state quickly sends out the email notification, then transitions back to Polling.
 
-.
 
 **User Management State Model Diagram**
 
@@ -283,7 +282,6 @@ Description:
 - If an error is encountered during either proccess, an error handler will complete the proccess and return related information to the requester.
 - Upon successful completion, a response is constructed and returned to the requester.
 
-.
 
 **Maps State Model Diagram**
 
@@ -328,7 +326,6 @@ Flow:
 5. In the event the remaining wait time is larger then their transit time, the flow loops back to step 3.
 6 In the event the remaining time is less than or equal to their transit time, the Send Notification activity runs, sending the notification email.
 
-.
 
 **User Management Activity Flow Diagram**
 
@@ -354,7 +351,6 @@ Flow:
 5. If an error is encountered during either process, the invalid response process begins, and the error is appropriately handled and structured for a response.
 6. The process will always end with a response being formatted and sent to the requester.
 
-.
 
 **Maps Activity Flow Diagram**
 
@@ -378,6 +374,19 @@ Flow:
 5. `Return HTML response`: The HTML is compiled and sent back to the requester.
 
 ***
+# Team Demos
+
+## Maps
+
+![Maps Demo](https://drive.google.com/file/d/1A-9L00NHgOUahW2y45HNOUOOX8aWe1En/view?usp=drive_link)
+
+## User Management
+
+![User Management Demo](https://drive.google.com/file/d/1C8v3QjjrESHTxvnVEXAUTwP9-JEOpSCV/view?usp=drive_link)
+
+## Notifications
+
+![Notifications Demo](https://drive.google.com/file/d/1iRaLoP5Ngpq58ttVLhI83FcbJwrOm8Oc/view?usp=drive_link)
 
 # Contributions
 
