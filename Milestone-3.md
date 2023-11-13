@@ -149,8 +149,6 @@ The Plan to test if your QA objective will be met
 
 **Notifications Design Pattern**
 
-todo: explain pattern, give rationale for choice, and describe implementation.
-
 The pattern implemented in the notification miscroservice is the Factory design pattern.  The idea here is that it is possible that different kinds of notifications could be sent via email in the future, so the parameters of the email, including text body, subject, and recipient are passed into the factory, and the function is created.  This is a simple and useful design pattern which made it a smart choice, especially as it allows for new notification types in the future.
 
 .
