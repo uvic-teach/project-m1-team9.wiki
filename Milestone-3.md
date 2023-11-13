@@ -183,7 +183,7 @@ class MapView:
 
 **Notifications State Model Diagram**
 
-todo: link image
+![image](Assets/M3/Notification_SM.drawio.png)
 
 Description:
 - todo
