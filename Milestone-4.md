@@ -1,4 +1,4 @@
-TODO
+We will be performing the peer Architecture Package review with Team 10.
 
 # Milestone 4
 
