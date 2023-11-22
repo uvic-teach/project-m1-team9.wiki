@@ -9,3 +9,5 @@ This is our Wiki homepage. Follow the links below to see our progress!
 > [Milestone 2](https://github.com/uvic-teach/project-m1-team9/wiki/Milestone-2)
 
 > [Milestone 3](https://github.com/uvic-teach/project-m1-team9/wiki/Milestone-3)
+
+> [Milestone 4](https://github.com/uvic-teach/project-m1-team9/wiki/Milestone-4)
