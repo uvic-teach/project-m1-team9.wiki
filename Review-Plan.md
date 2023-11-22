@@ -12,22 +12,17 @@ This page documents this process.
 
 ***
 
----
-
-___
-
-
 # Question Set
-> Question Set Name: tbd
+Question Set Name: tbd
+#
+**Purpose:** The purpose of this question set is to determine the effectiveness of the provided Architecture Package from the perspective of Maintainers.
 # 
-> Purpose: The purpose of this question set is to determine the effectiveness of the provided Architecture Package from the perspective of Maintainers.
+**Stakeholders and Concerns:** All those with a Maintainer role should be have their concerns represented.
 # 
-> Stakeholders and Concerns: All those with a Maintainer role should be have their concerns represented.
-# 
-> Questions: tbd
-
-> Expected Answers: tbd
-
-> Criticality: tbd
-
-> Advice: tbd
+**Questions:** tbd
+#
+**Expected Answers:** tbd
+#
+**Criticality:** tbd
+#
+**Advice:** tbd
