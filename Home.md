@@ -11,3 +11,13 @@ This is our Wiki homepage. Follow the links below to see our progress!
 > [Milestone 3](https://github.com/uvic-teach/project-m1-team9/wiki/Milestone-3)
 
 > [Milestone 4](https://github.com/uvic-teach/project-m1-team9/wiki/Milestone-4)
+
+Team 9
+
+* Brendon Waters
+* Brendan Wadey
+* Robbie Thomlinson
+* Albert Gorenstein
+* Mac Larsen
+* Josh Sheehan
+* Stephen Neale
