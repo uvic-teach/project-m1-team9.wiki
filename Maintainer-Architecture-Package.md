@@ -14,15 +14,15 @@ TODO
 
 TODO: Complete sections for skeleton and then fill out details.
 
-## Module View
+## Module Views
 
 TODO
 
-## C&C View
+## C&C Views
 
 TODO
 
-## Allocation View
+## Allocation Views
 
 TODO
 
