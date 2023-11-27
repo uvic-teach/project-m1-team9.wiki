@@ -8,21 +8,34 @@ We will be performing the Architecture Package review following the 6 Step Revie
 5. Perform the review
 6. Analyze and summarize results
 
-This page documents this process.
+This page documents the question set used as part of the 6 step review process.
 
 ***
 
 # Question Set
-Question Set Name: tbd
+Question Set Name: Ascertaining the Effectiveness of the Provided Maintainer Architecture Package
 #
-**Purpose:** The purpose of this question set is to determine the effectiveness of the provided Architecture Package from the perspective of Maintainers.
+**Purpose:** The purpose of this question set is to determine the effectiveness of the provided Architecture Package from the perspective of Maintainers, as well as determine whether or not Maintainers would be able to perform their duties with the information provided therein.
 # 
 **Stakeholders and Concerns:** All those with a Maintainer role should be have their concerns represented.
 # 
-**Questions:** tbd
+**Questions:**
+Respondents: All Maintainers
+1. Before reading the AD, list the basic issues you may have with maintaining the provided architecture, using information already known prior to the review (such as basic description of the system).
+2. Find and record all places in the AD where one of these basic issues were covered or addressed.
+3. Find and record all places in the AD where one of these basic issues were **not** covered or addressed.
+4. Record all instances of description insufficient or too vague for Maintainer understanding.
+5. 
 #
-**Expected Answers:** tbd
+**Expected Answers:**
+Every Maintainer should be able to form a decent grasp of the described architecture,
 #
-**Criticality:** tbd
+**Criticality:** 
 #
-**Advice:** tbd
+**Advice:** N/A
+(as an all-hands meeting is required, there are no other review sessions that will take place before or after this one. As such, there is no advice to be gained from them which would inform this review.)
+
+***
+
+# Review Results
+TBD - subject to result of the review.
