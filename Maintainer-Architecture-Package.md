@@ -2,9 +2,15 @@
 
 Team 9
 
+Software Architecture Document (SAD)
+
 Content Owners: Brendon Waters, Robbie Thomlinson, Albert Gorenstein, Brendan Wadey, Josh Sheehan, Mac Larsen, Stephen Neale
 
-## Software Architecture Document
+## Documentation Roadmap and Overview
+
+TODO
+
+## Architecture Background
 
 TODO: Complete sections for skeleton and then fill out details.
 
@@ -19,3 +25,10 @@ TODO
 ## Allocation View
 
 TODO
+
+## Mapping Between Views
+
+TODO
+
+## Glossary and Acronyms
+
