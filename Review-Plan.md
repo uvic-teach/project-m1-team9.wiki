@@ -1,4 +1,4 @@
-# Review Plan
+# Methodology:
 
 We will be performing the Architecture Package review following the 6 Step Review Process:
 1. Establish purpose of review
