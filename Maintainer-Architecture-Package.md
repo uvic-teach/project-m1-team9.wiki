@@ -218,8 +218,11 @@ TODO
 #### Element catalog
 
 `Notification Request`: A signal that represents that a request for a notification has sent received from triage on behalf of a user/patient.
+
 `Receive Request`: The triage’s request is received by Mr. Ed.
+
 `Poll Designated ED Queue`:
+
 - `Request ED Status`: Send a request to the ED to determine the estimated queue length for that ED.
 - `Estimate Time Remaining`: Determine the amount of time it will take for the user/patient to reach the front of the queue.
 - Decision Node: If the estimated time remaining is greater than the travel time for the user/patient to arrive at the ED, return to `Request ED Status`.
@@ -242,7 +245,9 @@ TODO
 #### Element catalog
 
 `Idle`: The state reached when there are no users/patients in the queue for the ED.
+
 `Polling`: The state when there are users/patients in the queue.  In this state, the ED is constantly polled to update the queue positioning and determine if there are any new users/patients to add to the queue.
+
 `Sending Notification`: The state reached when a user reaches a position in the queue when they should be notified to depart for the ED.
 
 
