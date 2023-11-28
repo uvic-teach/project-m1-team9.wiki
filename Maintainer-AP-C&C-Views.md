@@ -156,55 +156,6 @@ _Rationale_
 
 _Related Views_
 
-
-***
-
-**User Management Sequence Diagram View**
-
-_Primary presentation_
-
-![User Manage CC Diagram]()
-
-_Element catalogue_
-
-_Variability guide_
-
-_Rationale_
-
-_Related Views_
-
-***
-
-**Notifications Sequence Diagram View**
-
-_Primary presentation_
-
-![User Manage CC Diagram]()
-
-_Element catalogue_
-
-_Variability guide_
-
-_Rationale_
-
-_Related Views_
-
-***
-
-**Maps Sequence Diagram View**
-
-_Primary presentation_
-
-![User Manage CC Diagram]()
-
-_Element catalogue_
-
-_Variability guide_
-
-_Rationale_
-
-_Related Views_
-
 ***
 
 **User Management State Diagram View**
