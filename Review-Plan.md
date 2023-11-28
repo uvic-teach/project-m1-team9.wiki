@@ -32,7 +32,7 @@ Respondents: All Maintainers
 4. Record all instances of description insufficient or too vague for Maintainer understanding.
 5. Record any concerns over rationale, in instances where it is provided or should be provided.
 6. Record any concerns over constraints, in instances where they are provided or need to be provided.
-7. Would you be able to Maintain the provided software system using the given AD?
+7. Would you be able to maintain the provided software system using the given AD?
 8. What supplementary tools, diagrams or descriptions would be needed in the AD to further aid maintaining the provided software system?
 #
 **Expected Answers:**
