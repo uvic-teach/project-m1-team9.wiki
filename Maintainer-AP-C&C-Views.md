@@ -6,7 +6,7 @@ _Primary presentation_
 
 ![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M2/UserManagementServiceAssets/UserManage_CC.drawio.png)
 
-_Element catalog_
+_Element catalogue_
 
 `UserController` controls requests to the entire user management service. The controller will direct requests to the correct handler.
 
@@ -47,7 +47,7 @@ _Primary presentation_
 
 ![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M2/NotificationServiceAssets/Notification_CC.png)
 
-_Element catalog_
+_Element catalogue_
 
 _Variability guide_
 
@@ -63,7 +63,7 @@ _Primary presentation_
 
 ![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M2/MapServiceAssets/Map_CC.png)
 
-_Element catalog_
+_Element catalogue_
 
 _Variability guide_
 
@@ -79,7 +79,7 @@ _Primary presentation_
 
 ![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_AFD.drawio.png)
 
-_Element catalog_
+_Element catalogue_
 
 _Variability guide_
 
@@ -126,7 +126,7 @@ _Primary presentation_
 
 ![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/Maps_AFD.png)
 
-_Element catalog_
+_Element catalogue_
 
 _Variability guide_
 
@@ -143,7 +143,7 @@ _Primary presentation_
 
 ![User Manage CC Diagram]()
 
-_Element catalog_
+_Element catalogue_
 
 _Variability guide_
 
@@ -159,7 +159,7 @@ _Primary presentation_
 
 ![User Manage CC Diagram]()
 
-_Element catalog_
+_Element catalogue_
 
 _Variability guide_
 
@@ -175,7 +175,7 @@ _Primary presentation_
 
 ![User Manage CC Diagram]()
 
-_Element catalog_
+_Element catalogue_
 
 _Variability guide_
 
@@ -189,7 +189,7 @@ _Related Views_
 
 _Primary presentation_
 
-_Element catalog_
+_Element catalogue_
 
 _Variability guide_
 
@@ -231,7 +231,7 @@ _Related Views_
 
 _Primary presentation_
 
-_Element catalog_
+_Element catalogue_
 
 _Variability guide_
 
