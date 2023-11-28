@@ -108,11 +108,13 @@ TODO: This section provides a rationale for the major design decisions embodied 
 - **Rationale:** Chosen primarily for it's familiarity with some developers on the team it also provides several other for architecturally based benefits:
 
     - Sensible default configuration for quick starting point.
-    - Django is proven in thje field for a reliable tactic in highly scalable projects.
+    - Django is proven in the field for a reliable tactic in highly scalable projects.
     - Mature and well established framework with a lot of community resources.
     - Provides database abstraction to allow developers to work with Python objects instead of forming queries.
-    - Agnostic with regard to databse. We chose to use sqlite for our prototype, but we can easily swap to a more robust solution as the system is developed.
+    - Agnostic with regard to database backend. We chose to use SQLite for our prototype, but we can easily swap to a more robust solution as the system is developed.
     - Django follows the MVC Design Pattern which separates data handling, UI and business logic from one another to make it easier to evolve different aspects of the system separately.
+
+- **Alternative Considered:** The User Management team considered using Flask and Java Spring Boot but we decided to work with Django due to some developers unfamiliarity with the framework.
 
 **Analysis Results**
 
