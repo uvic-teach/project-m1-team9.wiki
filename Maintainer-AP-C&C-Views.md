@@ -170,9 +170,24 @@ _Primary presentation_
 
 _Element catalogue_
 
+- Gather context: The Django view class function `get_context_data()`, where logic can be implemented to gather relevant data to pass into the service's HTML templates for a specific request.
+- Generate `location` map: JavaScript implemented in the service's HTML template to generate a map using the library Leaflet, and the `location` coordinates passed into the template from `get_context_data()`.
+- Return HTML Response: If no errors occurred, the generated HTML and location map is sent back to the requester with code 200 (success).
+- Gather error data: In the event of an error during the HTML GET request (example: an invalid request URL), the Django application gathers detailed error data for an HTML error response to the requester (detailed error responses can be turned off in Django settings).
+
 _Variability guide_
 
+1. `GET Request`: The user submits a GET request from the Mr Ed user interface with their location data in the URL.
+2. The Django application parses the request URL to determine which map to generate.
+3. `Gather context`: `get_context_data()` retrieves relevant coordinate data and passes it into the HTML template.
+4. `Generate map`: JavaScript in the HTML template generates a map with the given coordinates using the Leaflet library.
+5. `Return HTML response`: The HTML is compiled and sent back to the requester.
+
 _Rationale_
+
+Following the Strategy Design pattern, the maps micro service as a separate entity will respond with an appropriate map algorithm to each GET request from other services. Each map will be generated within JavaScript and HTML on the user's client, minimizing service overhead.
+
+Being deployed as a web server on Google Cloud, it can handle many concurrent requests with minimal latency. 
 
 _Related Views_
 
