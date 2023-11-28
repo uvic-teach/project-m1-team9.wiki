@@ -91,6 +91,8 @@ The micro service employs a "strategy" design pattern in its own implementation.
 
 _Related Views_
 
+- Maps State Model Diagram (found below).
+
 ***
 
 **User Management Activity Diagram View**
@@ -191,6 +193,8 @@ Being deployed as a web server on Google Cloud, it can handle many concurrent re
 
 _Related Views_
 
+- Maps State Model Diagram (found below).
+
 ***
 
 **User Management State Diagram View**
@@ -259,11 +263,28 @@ _Primary presentation_
 
 _Element catalogue_
 
+Refer to Maps Component & Connector Diagram above.
+
 _Variability guide_
+
+- Starts: The starting state is in a waiting state.
+- The next state is the get request sent in by the user to take it out of the idle state.
+- Next state is reading the url to boot up the web interface.
+- Then from the url state there are two possible states out of it. 
+a) Error state where was unable to read url .
+b) successfully read url then proceeds into the state for compiling data.
+- The compiling data state is where the four cities are available to compile for the map. 
+- Then all on of the four cities is chosen after data is compiled.
+- Then Render html response for the chosen area.
+- When done with html response, return back to idle/waiting state (start).
 
 _Rationale_
 
+Refer to Maps Activity Flow Diagram above.
+
 _Related Views_
 
+- Maps Component & Connector Diagram (found above).
+- Maps Activity Flow Diagram (found above).
 
 ***
