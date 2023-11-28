@@ -6,17 +6,9 @@ Software Architecture Document (SAD)
 
 Content Owners: Brendon Waters, Robbie Thomlinson, Albert Gorenstein, Brendan Wadey, Josh Sheehan, Mac Larsen, Stephen Neale
 
-## Documentation Roadmap and Overview
-
-TODO
-
 ## Architecture Background
 
-TODO: Complete sections for skeleton and then fill out details.
-
 #### System Overview
-
-TODO: This section describes the general function and purpose for the system or subsystem whose architecture is described in this SAD.  
 
 The Mister ED system started as a project topic provided to us by the assignment description of milestone 1. The following is the initial project description provided.  
 
@@ -35,15 +27,11 @@ ___
 
 **Context**
 
-TODO: This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.  
-
 The goals of the software architecture are to implement the Mr.ED system as described above and to do so in a manner that is cognizant of the fact that this system is dealing with the medical system of British Columbia. The importance of the health care system for the citizens and workers of British Colubia cannot be understated and is integral to the architecture of the system. With an understanding of the importance of implementing the system correctly, and severity of the consequences of failing to do so, it is clear that the software architecture is integral to the development and maintainability of the system. Without clear documentation, clear goals, and maintainability in mind, the system might fail to meet the standards of care of the province, and possibly risk causing harm to people who use our system, or have become dependant on our system to access essential medical services.
 
 ___
 
 **Driving Requirements**
-
-TODO: This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
 
 *Functional Requirements*
 
@@ -85,8 +73,6 @@ ___
 
 **Architectural Approaches**
 
-TODO: This section provides a rationale for the major design decisions embodied by the software architecture. It describes any design approaches applied to the software architecture, including the use of architectural styles or design patterns, when the scope of those approaches transcends any single architectural view. The section also provides a rationale for the selection of those approaches. It also describes any significant alternatives that were seriously considered and why they were ultimately rejected. The section describes any relevant COTS issues, including any associated trade studies.
-
 *Major Design Decisions*
 
 **Microservices Architecture:**
@@ -119,19 +105,3 @@ TODO: This section provides a rationale for the major design decisions embodied 
     - Django follows the MVC Design Pattern which separates data handling, UI and business logic from one another to make it easier to evolve different aspects of the system separately.
 
 - **Alternative Considered:** The User Management team considered using Flask and Java Spring Boot but we decided to work with Django due to some developers unfamiliarity with the framework.
-
-**Analysis Results**
-
-TODO: This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
-
-## Mapping Requirements to Architecture
-
-TODO: This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
-
-
-## Mapping Between Views
-
-TODO
-
-## Glossary and Acronyms
-
