@@ -8,17 +8,17 @@ _Primary Presentation_
 
 _Element Catalog_
 
-__Virtual machine__: The execution environment where the executable of the system will be run.
+`Virtual machine`: The execution environment where the executable of the system will be run.
 
-__SQL Server__: The environment where the database is being hosted.
+`SQL Server`: The environment where the database is being hosted.
 
-__GitHub Server__: The hardware (server) on which the database and service are being hosted. This server is provided by GitHub.
+`GitHub Server`: The hardware (server) on which the database and service are being hosted. This server is provided by GitHub.
 
 _Variability Guide_
 
-__Change database__: Integrate the database changes through an interface in the service code and deploy. Then deploy the new database to the same address.
+- Change database: Integrate the database changes through an interface in the service code and deploy. Then deploy the new database to the same address.
 
-__Update service__: Deploy through the CI/CD pipeline integrated with GitHub.
+- Update service: Deploy through the CI/CD pipeline integrated with GitHub.
 
 _Related Views_
 
