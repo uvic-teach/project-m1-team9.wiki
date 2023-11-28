@@ -2,6 +2,8 @@
 
 [Milestone 1](https://github.com/uvic-teach/project-m1-team9/wiki/Milestone-1)
 
+> [Use Cases](https://github.com/uvic-teach/project-m1-team9/wiki/Use-Cases)
+
 [Milestone 2](https://github.com/uvic-teach/project-m1-team9/wiki/Milestone-2)
 
 [Milestone 3](https://github.com/uvic-teach/project-m1-team9/wiki/Milestone-3)
@@ -17,5 +19,3 @@
 > [Maintainer Allocation View](https://github.com/uvic-teach/project-m1-team9/wiki/Maintainer-AP-Allocation-Views)
 
 > [Maintainer Module View](https://github.com/uvic-teach/project-m1-team9/wiki/Maintainer-AP-Module-Views)
-
-[Use Cases](https://github.com/uvic-teach/project-m1-team9/wiki/Use-Cases)
