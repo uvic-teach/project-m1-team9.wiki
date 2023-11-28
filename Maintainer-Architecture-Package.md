@@ -193,6 +193,76 @@ See rationale for AFD
 
 #### Related views
 
+
+### Notifications Deployment View
+#### Primary presentation
+
+#### Element catalog
+TODO
+#### Context diagram
+TODO
+#### Variability guide
+TODO
+#### Rationale
+TODO
+#### Related views
+TODO
+
+
+### Notifications Activity View
+TODO
+#### Primary presentation
+
+![Notifications Activity Flow Diagram](https://github.com/uvic-teach/project-m1-team9/blob/cfc8e293b063dd8295d4d2bde133017aa647f617/Assets/M3/Notification_AFD.drawio.png)
+
+#### Element catalog
+
+`Notification Request`: A signal that represents that a request for a notification has sent received from triage on behalf of a user/patient.
+`Receive Request`: The triage’s request is received by Mr. Ed.
+`Poll Designated ED Queue`:
+- `Request ED Status`: Send a request to the ED to determine the estimated queue length for that ED.
+- `Estimate Time Remaining`: Determine the amount of time it will take for the user/patient to reach the front of the queue.
+- Decision Node: If the estimated time remaining is greater than the travel time for the user/patient to arrive at the ED, return to `Request ED Status`.
+- `Send Notification`: An email notification is sent to the user/patient notifying them to begin travelling to the ED.
+
+#### Context diagram
+TODO
+#### Variability guide
+TODO
+#### Rationale
+TODO
+#### Related views
+TODO
+### Notification State View
+
+#### Primary presentation
+
+![image](https://github.com/uvic-teach/project-m1-team9/blob/cfc8e293b063dd8295d4d2bde133017aa647f617/Assets/M3/Notification_SM.drawio.png)
+
+#### Element catalog
+
+`Idle`: The state reached when there are no users/patients in the queue for the ED.
+`Polling`: The state when there are users/patients in the queue.  In this state, the ED is constantly polled to update the queue positioning and determine if there are any new users/patients to add to the queue.
+`Sending Notification`: The state reached when a user reaches a position in the queue when they should be notified to depart for the ED.
+
+
+#### Context diagram
+
+#### Variability guide
+
+See variability guide for AFD
+
+#### Rationale
+
+See rationale for AFD
+
+#### Related views
+
+## Mapping Between Views
+
+TODO
+
+
 ## Mapping Between Views
 
 TODO
