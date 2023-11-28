@@ -14,6 +14,33 @@ TODO
 
 TODO: Complete sections for skeleton and then fill out details.
 
+TODO
+
+#### System Overview
+
+TODO: This section describes the general function and purpose for the system or subsystem whose architecture is described in this SAD.
+
+#### Context
+
+TODO: This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.
+
+#### Driving Requirements
+
+TODO: This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
+
+#### Architectural Approaches
+
+TODO: This section provides a rationale for the major design decisions embodied by the software architecture. It describes any design approaches applied to the software architecture, including the use of architectural styles or design patterns, when the scope of those approaches transcends any single architectural view. The section also provides a rationale for the selection of those approaches. It also describes any significant alternatives that were seriously considered and why they were ultimately rejected. The section describes any relevant COTS issues, including any associated trade studies.
+
+#### Analysis Results
+
+TODO: This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
+
+#### Mapping Requirements to Architecture
+
+TODO: This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
+
+
 ## Module Views
 
 TODO
