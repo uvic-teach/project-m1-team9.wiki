@@ -10,6 +10,8 @@
 
 > [Review Plan](https://github.com/uvic-teach/project-m1-team9/wiki/Review-Plan)
 
+> [Maintainer Architecture Package](https://github.com/uvic-teach/project-m1-team9/wiki/Maintainer-Architecture-Package)
+
 > [Maintainer C&C View](https://github.com/uvic-teach/project-m1-team9/wiki/Maintainer-AP-C&C-Views)
 
 > [Maintainer Allocation View](https://github.com/uvic-teach/project-m1-team9/wiki/Maintainer-AP-Allocation-Views)
