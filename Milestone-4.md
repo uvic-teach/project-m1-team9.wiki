@@ -23,10 +23,10 @@ TODO: Update below:
 
 # Contributions
 
-* **Brendon Waters** - 
-* **Brendan Wadey** - 
-* **MacKenzie Larsen** - 
-* **Albert Gorenstein** - 
-* **Stephen Neale** - 
+* **Brendon Waters** - Wiki setup and organization, snazzy new sidebar with proper nesting
+* **Brendan Wadey** - Review Plan page, Notification section in Allocation view
+* **MacKenzie Larsen** - Notification sections in C&C view
+* **Albert Gorenstein** - Notification sections in C&C view, Maintainer AP page
+* **Stephen Neale** - Module view page, website creation
 * **Josh Sheehan** - 
-* **Robbie Thomlinson** - 
+* **Robbie Thomlinson** - User management sections in C&C view and Allocation view
