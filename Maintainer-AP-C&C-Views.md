@@ -43,9 +43,9 @@ _Related views_
 
 **Notifications Component & Connector Diagram View**
 
-![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M2/NotificationServiceAssets/Notification_CC.png)
-
 _Primary presentation_
+
+![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M2/NotificationServiceAssets/Notification_CC.png)
 
 _Element catalog_
 
@@ -59,9 +59,9 @@ _Related Views_
 
 **Maps Component & Connector Diagram View**
 
-![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M2/MapServiceAssets/Map_CC.png)
-
 _Primary presentation_
+
+![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M2/MapServiceAssets/Map_CC.png)
 
 _Element catalog_
 
@@ -75,9 +75,9 @@ _Related Views_
 
 **User Management Activity Diagram View**
 
-![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_AFD.drawio.png)
-
 _Primary presentation_
+
+![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_AFD.drawio.png)
 
 _Element catalog_
 
@@ -91,11 +91,11 @@ _Related Views_
 
 **Notifications Activity Diagram View**
 
-![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/Notification_AFD.drawio.png)
-
 _Primary presentation_
 
-_Element catalog_
+![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/Notification_AFD.drawio.png)
+
+_Element catalogue_
 
 `Notification Request`: A signal that represents that a request for a notification has sent received from triage on behalf of a user/patient.
 
@@ -122,9 +122,9 @@ _Related Views_
 
 **Maps Activity Diagram View**
 
-![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/Maps_AFD.png)
-
 _Primary presentation_
+
+![User Manage CC Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/Maps_AFD.png)
 
 _Element catalog_
 
@@ -139,9 +139,9 @@ _Related Views_
 
 **User Management Sequence Diagram View**
 
-![User Manage CC Diagram]()
-
 _Primary presentation_
+
+![User Manage CC Diagram]()
 
 _Element catalog_
 
@@ -155,9 +155,9 @@ _Related Views_
 
 **Notifications Sequence Diagram View**
 
-![User Manage CC Diagram]()
-
 _Primary presentation_
+
+![User Manage CC Diagram]()
 
 _Element catalog_
 
@@ -171,9 +171,9 @@ _Related Views_
 
 **Maps Sequence Diagram View**
 
-![User Manage CC Diagram]()
-
 _Primary presentation_
+
+![User Manage CC Diagram]()
 
 _Element catalog_
 
