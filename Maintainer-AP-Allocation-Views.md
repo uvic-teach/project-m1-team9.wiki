@@ -20,6 +20,16 @@ _Primary Presentation_
 
 _Element Catalog_
 
+`Web Host Service`: The service which will provided dedicated hosting for our web-based solution.
+
+`Docker`: The base tool which will be used to deploy and run our solution.
+
+`User DB`: The users actively waiting for notifications will be kept within a small database.
+
+`email_notification.py`: The python program which handles the logic of polling ED queue posisitions and determining when to send out the notification.
+
+`emails.py`: The python program which handles the actual delivery of email notifications.
+
 _Variability Guide_
 
 _Related Views_
