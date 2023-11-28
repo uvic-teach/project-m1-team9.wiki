@@ -87,6 +87,8 @@ _Variability Guide_
 
 _Rationale_
 
+The maps service is lightweight, and must be easily maintained and updated. The Django web framework was most suited for this purpose, and the Google Cloud deployment service provides many powerful analytics and availability tools to measure service performance and uptime.
+
 _Related Views_
 
 - [User Management State Model Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_SM.drawio.png)

@@ -24,6 +24,10 @@ _Variability Guide_
 
 `Locate Nearby Solution` is currently parametarized by four different locations: Victoria, Sydney, Nanaimo, and Vancouver. Dynamic location data could be implemented for more robust user location support.
 
+_Rationale_
+
+Refer to [textual descriptions](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M1/UseCases.md) of the Use Cases.
+
 _Related Views_
 
 - [Maps Activity Flow Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/Maps_AFD.png)
