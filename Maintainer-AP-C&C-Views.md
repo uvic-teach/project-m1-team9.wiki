@@ -184,3 +184,60 @@ _Rationale_
 _Related Views_
 
 ***
+
+**User Management State Diagram View**
+
+_Primary presentation_
+
+_Element catalog_
+
+_Variability guide_
+
+_Rationale_
+
+_Related Views_
+
+
+***
+
+**Notification State Diagram View**
+
+_Primary presentation_
+
+![image](https://github.com/uvic-teach/project-m1-team9/blob/cfc8e293b063dd8295d4d2bde133017aa647f617/Assets/M3/Notification_SM.drawio.png)
+
+_Element catalogue_
+
+`Idle`: The state reached when there are no users/patients in the queue for the ED.
+
+`Polling`: The state when there are users/patients in the queue.  In this state, the ED is constantly polled to update the queue positioning and determine if there are any new users/patients to add to the queue.
+
+`Sending Notification`: The state reached when a user reaches a position in the queue when they should be notified to depart for the ED.
+
+
+_Variability guide_
+
+__Queue Length and Position__:  The amount of time polling is controlled by the ED's queue.  The amount of time for the activity to be completed is dependent on the size of the queue when the user/patient enters the queue.  Furthermore, the ED may decide to change the user's/patient's queue position if they determine their are other, higher priority patients.
+
+_Rationale_
+
+The outcome of this activity is the user being sent an email telling them to depart for the ED once a request for a notification has been sent by the triage.  To reach this outcome, the user's position in the ED's queue must be polled to determine the appropriate time for the notification to be sent.
+
+_Related Views_
+
+***
+
+**Maps State Diagram View**
+
+_Primary presentation_
+
+_Element catalog_
+
+_Variability guide_
+
+_Rationale_
+
+_Related Views_
+
+
+***
