@@ -26,10 +26,14 @@ All those with a Maintainer role should be have their concerns represented.
 **Questions:**
 
 Respondents: All Maintainers
-1. Before reading the AD, list the basic issues you may have with maintaining the provided architecture, using information already known prior to the review (such as basic description of the system).
+1. Before reading the AD, list the basic issues you may have with maintaining the provided architecture, using information already known prior to the review (such as the basic description of the system).
 2. Find and record all places in the AD where one of these basic issues were covered or addressed.
 3. Find and record all places in the AD where one of these basic issues were **not** covered or addressed.
-5. Record all instances of description insufficient or too vague for Maintainer understanding.
+4. Record all instances of description insufficient or too vague for Maintainer understanding.
+5. Record any concerns over rationale, in instances where it is provided or should be provided.
+6. Record any concerns over constraints, in instances where they are provided or need to be provided.
+7. Would you be able to Maintain the provided software system using the given AD?
+8. What supplementary tools, diagrams or descriptions would be needed in the AD to further aid maintaining the provided software system?
 #
 **Expected Answers:**
 
