@@ -66,9 +66,13 @@ _Primary presentation_
 _Element catalogue_
 
 `EDMapData`: A python application that parses the bc.gov public database of ED locations for displaying on MapService.
+
 `EDMapView`: A python component in the Django-based webapp responsible for compiling contextual data (such as the interactive map) to build HTML for the webpage.
+
 `EDMapURLHandler`: Another python component in the Django webapp responsible for mapping URL requests to the map service to the interactive map HTML and Javascript.
+
 `Leaflet Map Library`: An open-source Javascript Library capable of rendering interactive mobile-friendly maps with contextual data such as coordinates, field containers, and groupings.
+
 `BC.gov`: A CSV of the official government of British Columbia's public database of ED locations.
 
 _Variability guide_
