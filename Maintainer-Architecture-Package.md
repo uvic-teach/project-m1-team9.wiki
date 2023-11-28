@@ -37,6 +37,24 @@ The goals of the software architecture are to implement the Mr.ED system as desc
 
 TODO: This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
 
+*Functional Requirements*
+
+**Virtual Triage:** The system must be able to conduct a virtual triage process using a questionnaire to assess the severity of a patient's medical condition.
+
+**ED Capacity Information:** It should provide real-time information about the capacity and waiting times of Emergency Departments in the user's area.
+
+**Virtual Queue Management:** The system needs to manage a virtual waiting queue for patients, allowing them to wait at home until they are called for their turn.
+
+**User Registration and Authentication:** Users must be able to register and authenticate using their Personal Health Number (PHN).
+
+**Treatment Recommendations:** Based on the virtual triage, the system should offer recommendations for appropriate courses of action (e.g., visiting an ED, consulting a GP, etc.).
+
+**Notification System:** There should be a mechanism to notify patients about their queue status and when they should head to the ED.
+
+**Data Privacy and Security:** The system must ensure the confidentiality and integrity of user data, especially because it handles sensitive medical information.
+
+**User Profile Management:** Users must be able to update their personal information like contact details, preferred ED, etc.
+
 **Architectural Approaches**
 
 TODO: This section provides a rationale for the major design decisions embodied by the software architecture. It describes any design approaches applied to the software architecture, including the use of architectural styles or design patterns, when the scope of those approaches transcends any single architectural view. The section also provides a rationale for the selection of those approaches. It also describes any significant alternatives that were seriously considered and why they were ultimately rejected. The section describes any relevant COTS issues, including any associated trade studies.
