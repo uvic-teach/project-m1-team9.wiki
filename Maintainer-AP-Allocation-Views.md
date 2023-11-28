@@ -1,0 +1,64 @@
+**Mr. ED Allocation View**
+
+**User Management Deployment Diagram**
+
+_Primary Presentation_
+
+![User Management Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/UserManagementServiceAssets/UserManage_DD.png)
+
+_Element Catalog_
+
+_Variability Guide_
+
+_Related Views_
+
+**Notifications Deployment Diagram**
+
+_Primary Presentation_
+
+![Notifications Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/e38627063bc98119734fe5f2106759b27a75944f/Assets/M2/NotificationServiceAssets/Notifications_DD.drawio.png)
+
+_Element Catalog_
+
+_Variability Guide_
+
+_Related Views_
+
+**Maps Service Deployment Diagram**
+
+_Primary Presentation_
+
+![Maps Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M2/MapServiceAssets/Map_DD.png)
+
+_Element Catalog_
+
+`GitHub CI/CD Machine`: A virtual machine managed by GitHub that runs the CI/CD scripts for the Django webapp.
+
+`Google Cloud`: A cloud service provider, with built-in management for scaling, APIs, storage, and more.
+
+`EDMap Service App Engine`: An environment which the Django application runs on in the Google Cloud servers.
+
+`Web Server`: The running production version of the EDMapService Django webapp
+
+`User Device`: The machine users utilize to connect to the web server via a web browser or the MrED User interface.
+
+`Cloud storage`: Storage in the Google Cloud servers that is dedicated for the App Engine's static files, images, Django files, etc.
+
+`app.yaml`: A configuration file used by the Google Cloud App Engine to configure the deployment environment.
+
+`Google Cloud credentials`: A secret variable holding the authentification credentials to the accompanying Google Cloud project.
+
+_Variability Guide_
+
+- The Google Cloud CLI depends on `app.yaml` and the Google Cloud credentials variable in order to properly target and set up the desired App Engine.
+- The App Engine depends on Cloud storage for runtime files, and on Google Cloud for resource management and traffic routing.
+- The GitHub CI/CD Machine depends on GitHub management and servers in order to execute the appropriate CLI scripts to activate the Google Cloud deployment.
+- The microservice must be configured to have the deployment machine as an allowed host in the Django project settings.
+
+_Related Views_
+
+- [User Management State Model Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_SM.drawio.png)
+
+- [Notifications State Model Diagram](https://github.com/uvic-teach/project-m1-team9/blob/cfc8e293b063dd8295d4d2bde133017aa647f617/Assets/M3/Notification_SM.drawio.png)
+
+- [Maps State Model Diagram](https://github.com/uvic-teach/project-m1-team9/assets/145617503/7542ff4a-5b11-499a-9139-a1cadae2589a)

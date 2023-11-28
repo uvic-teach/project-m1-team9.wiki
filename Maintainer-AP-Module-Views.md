@@ -1,10 +1,10 @@
 **Mr. ED Module View**
 
-_Primary presentation_
+_Primary Presentation_
 
 ![Use Case Diagram](https://github.com/uvic-teach/project-m1-team9/blob/main/Assets/M1/UseCaseDiagram.drawio.png)
 
-_Element catalog_
+_Element Catalog_
 
 `Patient` is the main end user/consumer of the Mr. ED service, accessing it through their registered account with a device over the internet. Using the Mr. ED service, they can achieve certain use cases according to the primary presentation.
 
@@ -16,7 +16,7 @@ _Element catalog_
 
 `Medical Hotline` represents a possible phone-in service to undergo virtual triages, and/or prescribe medication for low-severity patients to ease the load on GP Clinics.
 
-_Variability guide_
+_Variability Guide_
 
 `BC Health Database` could be identified and parsed or requested from in order to perform verification when a user makes a new account or logs into an existing one.
 
@@ -24,7 +24,7 @@ _Variability guide_
 
 `Locate Nearby Solution` is currently parametarized by four different locations: Victoria, Sydney, Nanaimo, and Vancouver. Dynamic location data could be implemented for more robust user location support.
 
-_Related views_
+_Related Views_
 
 - [Maps Activity Flow Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/Maps_AFD.png)
 
