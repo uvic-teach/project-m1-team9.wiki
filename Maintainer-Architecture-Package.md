@@ -27,11 +27,15 @@ The mister ED system started as a project topic provided to us by the assignment
 
 - *Mr. ED (Emergency Department) is a web-based application that lowers friction for eligible citizens to seek medical care and to decrease impact on the medical system by allowing individuals seeking medical care to be triaged virtually, locate ED's and view their current capacity, locate other medical services, and reduce ED waiting room congestion by enabling triaged patients to wait outside of the ED itself and notifying them to arrive as care is availiable. Users of the system are already registered for medical care in the Province of British Columbia and can log-in with their Personal Health Number in order to undergo virtual triage. Mr. ED utilizes a brief questionnaire, referred to as virtual triage, in order to determine the severity of their medical issue after which the Mr. ED system will recommend different treatment options and information based on the results. The system's provided information include capacity of ED's in their area, locations of recommended treatment options, and contact information of medical services based on identified need. If the user is successfully virtually triaged, the system will be able to put them into a prioity queue implemented by the ED as if they had been triaged in person at the ED, and given the option to receive notifications for when they are ready to be treated by the ED, allowing them to do other things and freeing up the waiting room of the ED. The system will allow users to update personal information, such as contact information, address, preferred ED to be sent to, etc., as well as verifying that information as services are provided to ensure data integrity and fault prevention.*
 
+___
+
 **Context**
 
 TODO: This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.  
 
 The goals of the software architecture are to implement the Mr.ED system as described above and to do so in a manner that is cognizant of the fact that this system is dealing with the medical system of British Columbia. The importance of the health care system for the citizens and workers of British Colubia cannot be understated and is integral to the architecture of the system. With an understanding of the importance of implementing the system correctly, and severity of the consequences of failing to do so, it is clear that the software architecture is integral to the development and maintainability of the system. Without clear documentation, clear goals, and maintainability in mind, the system might fail to meet the standards of care of the province, and possibly risk causing harm to people who use our system, or have become dependant on our system to access essential medical services.
+
+___
 
 **Driving Requirements**
 
@@ -54,6 +58,26 @@ TODO: This section lists the functional requirements quality attributes and desi
 **Data Privacy and Security:** The system must ensure the confidentiality and integrity of user data, especially because it handles sensitive medical information.
 
 **User Profile Management:** Users must be able to update their personal information like contact details, preferred ED, etc.
+
+*Quality Attributes*
+
+**Reliability:** The system must be reliable, with minimal downtime, as it serves a critical function in emergency healthcare.
+
+**Scalability:** It should be scalable to handle a large number of concurrent users, especially during peak times.
+
+**Performance:** The system must process information rapidly, especially for real-time features like ED capacity updates and virtual queuing.
+
+**Usability:** It should have an intuitive user interface, accessible to people with varying levels of technical proficiency.
+
+**Accessibility:** The system must be accessible to users with disabilities.
+
+**Security:** High-level security measures are necessary to protect sensitive health data.
+
+**Interoperability:** The system should be able to integrate seamlessly with other healthcare systems and databases.
+
+**Maintainability:** The architecture should facilitate easy updates and maintenance.
+
+___
 
 **Architectural Approaches**
 
