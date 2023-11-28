@@ -1,5 +1,3 @@
-# Methodology:
-
 We will be performing the Architecture Package review following the 6 Step Review Process:
 1. Establish purpose of review
 2. Establish the subject of the review
@@ -8,7 +6,7 @@ We will be performing the Architecture Package review following the 6 Step Revie
 5. Perform the review
 6. Analyze and summarize results
 
-This page documents the question set used as part of the 6 step review process.
+This page documents the question set used as part of the 6 step review process. The question set format neatly includes almost all steps of the review process, except for the analyze and summarize results step.
 
 ***
 
@@ -21,7 +19,7 @@ The purpose of this question set is to determine the effectiveness of the provid
 # 
 **Stakeholders and Concerns:** 
 
-All those with a Maintainer role should be have their concerns represented.
+All those with a Maintainer role should be involved and have their concerns represented.
 # 
 **Questions:**
 
@@ -34,6 +32,7 @@ Respondents: All Maintainers
 6. Record any concerns over constraints, in instances where they are provided or need to be provided.
 7. Would you be able to maintain the provided software system using the given AD?
 8. What supplementary tools, diagrams or descriptions would be needed in the AD to further aid maintaining the provided software system?
+9. Record and communicate any remaining issues or questions to the Architects who provided the AD.
 #
 **Expected Answers:**
 
