@@ -97,9 +97,24 @@ _Primary presentation_
 
 _Element catalog_
 
+`Notification Request`: A signal that represents that a request for a notification has sent received from triage on behalf of a user/patient.
+
+`Receive Request`: The triage’s request is received by Mr. Ed.
+
+`Poll Designated ED Queue`:
+
+- `Request ED Status`: Send a request to the ED to determine the estimated queue length for that ED.
+- `Estimate Time Remaining`: Determine the amount of time it will take for the user/patient to reach the front of the queue.
+- Decision Node: If the estimated time remaining is greater than the travel time for the user/patient to arrive at the ED, return to `Request ED Status`.
+- `Send Notification`: An email notification is sent to the user/patient notifying them to begin travelling to the ED.
+
 _Variability guide_
 
+__Queue Length and Position__:  The amount of time polling is controlled by the ED's queue.  The amount of time for the activity to be completed is dependent on the size of the queue when the user/patient enters the queue.  Furthermore, the ED may decide to change the user's/patient's queue position if they determine their are other, higher priority patients.
+
 _Rationale_
+
+The outcome of this activity is the user being sent an email telling them to depart for the ED once a request for a notification has been sent by the triage.  To reach this outcome, the user's position in the ED's queue must be polled to determine the appropriate time for the notification to be sent.
 
 _Related Views_
 
