@@ -27,25 +27,25 @@ The mister ED system started as a project topic provided to us by the assignment
 
 - *Mr. ED (Emergency Department) is a web-based application that lowers friction for eligible citizens to seek medical care and to decrease impact on the medical system by allowing individuals seeking medical care to be triaged virtually, locate ED's and view their current capacity, locate other medical services, and reduce ED waiting room congestion by enabling triaged patients to wait outside of the ED itself and notifying them to arrive as care is availiable. Users of the system are already registered for medical care in the Province of British Columbia and can log-in with their Personal Health Number in order to undergo virtual triage. Mr. ED utilizes a brief questionnaire, referred to as virtual triage, in order to determine the severity of their medical issue after which the Mr. ED system will recommend different treatment options and information based on the results. The system's provided information include capacity of ED's in their area, locations of recommended treatment options, and contact information of medical services based on identified need. If the user is successfully virtually triaged, the system will be able to put them into a prioity queue implemented by the ED as if they had been triaged in person at the ED, and given the option to receive notifications for when they are ready to be treated by the ED, allowing them to do other things and freeing up the waiting room of the ED. The system will allow users to update personal information, such as contact information, address, preferred ED to be sent to, etc., as well as verifying that information as services are provided to ensure data integrity and fault prevention.*
 
-#### Context
+**Context**
 
 TODO: This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.  
 
 The goals of the software architecture are to implement the Mr.ED system as described above and to do so in a manner that is cognizant of the fact that this system is dealing with the medical system of British Columbia. The importance of the health care system for the citizens and workers of British Colubia cannot be understated and is integral to the architecture of the system. With an understanding of the importance of implementing the system correctly, and severity of the consequences of failing to do so, it is clear that the software architecture is integral to the development and maintainability of the system. Without clear documentation, clear goals, and maintainability in mind, the system might fail to meet the standards of care of the province, and possibly risk causing harm to people who use our system, or have become dependant on our system to access essential medical services.
 
-#### Driving Requirements
+**Driving Requirements**
 
 TODO: This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
 
-#### Architectural Approaches
+**Architectural Approaches**
 
 TODO: This section provides a rationale for the major design decisions embodied by the software architecture. It describes any design approaches applied to the software architecture, including the use of architectural styles or design patterns, when the scope of those approaches transcends any single architectural view. The section also provides a rationale for the selection of those approaches. It also describes any significant alternatives that were seriously considered and why they were ultimately rejected. The section describes any relevant COTS issues, including any associated trade studies.
 
-#### Analysis Results
+**Analysis Results**
 
 TODO: This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
 
-#### Mapping Requirements to Architecture
+**Mapping Requirements to Architecture**
 
 TODO: This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
 
@@ -58,11 +58,13 @@ TODO
 
 TODO
 
-### User Management Component View
+**User Management Component View**
 
-#### Primary presentation
+_Primary presentation_
 
-#### Element catalog
+TODO
+
+_Element catalog_
 
 `UserController` controls requests to the entire user management service. The controller will direct requests to the correct handler.
 
@@ -74,9 +76,9 @@ TODO
 
 `Database access` is a dependancy of the user management service.  This dependancy implies that the service must have access to some means of storing and retrieving data.  Access to the database is abstracted through the `UserRepository` component.
 
-#### Context diagram
+_Context diagram_
 
-#### Variability guide
+_Variability guide_
 
 __Changing user fields__: If the requirements related to user data are changed:
 
@@ -87,7 +89,7 @@ __Changing database__:
 
 - Impliment the interface defined by the `UserRepository` component.  The `UserService` does not need to change when the database changes.
 
-#### Rationale
+**Rationale**
 
 This service was initially planned to be directly responsible for user authentication. This idea was scrapped in favour of attatching an external ID to each user, to associate it with authentication provided by a different service.
 
