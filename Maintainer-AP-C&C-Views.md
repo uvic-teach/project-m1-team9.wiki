@@ -4,7 +4,7 @@ TODO
 
 _Primary presentation_
 
-TODO
+TODO: embed image
 
 _Element catalog_
 
