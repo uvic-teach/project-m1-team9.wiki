@@ -65,9 +65,25 @@ _Primary presentation_
 
 _Element catalogue_
 
+`EDMapData`: A python application that parses the bc.gov public database of ED locations for displaying on MapService.
+`EDMapView`: A python component in the Django-based webapp responsible for compiling contextual data (such as the interactive map) to build HTML for the webpage.
+`EDMapURLHandler`: Another python component in the Django webapp responsible for mapping URL requests to the map service to the interactive map HTML and Javascript.
+`Leaflet Map Library`: An open-source Javascript Library capable of rendering interactive mobile-friendly maps with contextual data such as coordinates, field containers, and groupings.
+`BC.gov`: A CSV of the official government of British Columbia's public database of ED locations.
+
 _Variability guide_
 
+- The Django based web app EDMapService depends on the EDMapData to retrieve and provide ED coordinates data.
+- EDMapData is in the form of a CSV, that gets parsed by the Django web application during runtime.
+- The EDMapView component relies on the JavaScript Library Connector to interact with the Leaflet library for map rendering.
+- The EDMapService microservice is configured with appropriate routing and settings to handle incoming HTTP requests and serve rendered map responses.
+- The EDMapData module is configured to retrieve data from BC.gov's public spreadsheet of ED coordinates.
+
 _Rationale_
+
+Adhering to the micro service design pattern, this service does not directly interact with any other major components in the whole system. As the maps service is independent, it can easily be changed over time to conform to stakeholder needs. 
+
+The micro service employs a "strategy" design pattern in its own implementation. The service must be able to dynamically generate a map for the user out of the four locations supported. Therefore different algorithms can be implemented to generate coordinate data for each location. `get_context_data()` in the Django view class can then use the appropriate algorithm for the given location, and pass in the correct coordinate data to the HTML for map generation.
 
 _Related Views_
 
