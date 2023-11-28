@@ -20,6 +20,9 @@ _Variability Guide_
 
 - Update service: Deploy through the CI/CD pipeline integrated with GitHub.
 
+_Rationale_
+
+
 _Related Views_
 
 **Notifications Deployment Diagram**
@@ -44,6 +47,9 @@ _Variability Guide_
 
 - The emails.py program relies on a given "sender" Google email address to send out the email notifications; the exact sender email address is variable.
 - email_notification.py assumes a contract with the serviced ED's, such as the logic of their ED queues and the interface used to poll them. These methods are variable due to future scalability to EDs with non-standard queues.
+
+_Rationale_
+The Notifications microservice requires little complexity to achieve it's function and satisfy user requirements. As such, it is simply deployed using a web host service with docker, with only two internal programs running it.
 
 _Related Views_
 
@@ -78,6 +84,8 @@ _Variability Guide_
 - The App Engine depends on Cloud storage for runtime files, and on Google Cloud for resource management and traffic routing.
 - The GitHub CI/CD Machine depends on GitHub management and servers in order to execute the appropriate CLI scripts to activate the Google Cloud deployment.
 - The microservice must be configured to have the deployment machine as an allowed host in the Django project settings.
+
+_Rationale_
 
 _Related Views_
 
