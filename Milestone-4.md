@@ -4,14 +4,9 @@ We will be performing the peer Architecture Package review with Team 10.
 
 ## Tasks
 
-**1. Build architecture documentation package**
+**1. Build architecture documentation package** 1/2 ✓
 
-TODO: Build documentation package for Maintainers as your stakeholders.
-Maintainers need a good amount of detail in module and C&C views and a reasonable focus on allocation.
-
-**2. Plan and conduct the review of the architecture package**
-
-TODO: Plan your architecture package with a question set and conduct the review with another group: tentative date of 28 Nov 2023.
+**2. Plan and conduct the review of the architecture package** ✓
 
 **3. Finish the implementation of your system**
 
