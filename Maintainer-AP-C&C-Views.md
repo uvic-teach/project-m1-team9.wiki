@@ -189,6 +189,8 @@ _Related Views_
 
 _Primary presentation_
 
+![image](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_SM.drawio.png)
+
 _Element catalogue_
 
 _Variability guide_
@@ -230,6 +232,8 @@ _Related Views_
 **Maps State Diagram View**
 
 _Primary presentation_
+
+![image](https://github.com/uvic-teach/project-m1-team9/assets/145617503/7542ff4a-5b11-499a-9139-a1cadae2589a)
 
 _Element catalogue_
 
