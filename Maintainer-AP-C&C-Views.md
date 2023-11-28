@@ -81,9 +81,31 @@ _Primary presentation_
 
 _Element catalogue_
 
+`User` is an object that represents an entity in the user database table.  A user has fields:
+
+- `id` a unique key associated with each user.
+- `phn` (public health number), an identifier that associates the user with their healthcare data.
+- `email` the users email address.
+- `name` the users first and last names.
+- `birth_date` the users date of birth.
+- `joined_date` the date the user was created in the database.
+- `auth_token` an identifier that asscotiates the user with an authenticated user in a 3rd party authentication service.
+
+`Request recieved`: A signal that represents a REST API request has been recieved, and the process of responding to the request can begin.
+
+_Context diagram_
+
 _Variability guide_
 
+- Database: The location that users are inserted and retrieved from can be changed by redefining the `Query user` and `Retrieve user` activities.  Programatically this means fulfilling an interface with a different implimentation.  The activity can be run independtantly of what database is used.
+
+- Exceptions: Exceptions can be handled by any configured exception handler.  When an exception is generated, it is automatically passed to the chosen exception handler, which can coordinate a response to the client.
+
+- Redfining `User`: The user can be redefined so long as the implimentation does not create dependencies to particular user fields that may be removed in the future.
+
 _Rationale_
+
+This view describes the flow of the user management system recieving and responding to a request.  Their are two routes for this request: `Query user`, or `Insert user`.  Either route results in a response after having completed the requested action and acquired necessary data.
 
 _Related Views_
 
@@ -193,9 +215,23 @@ _Primary presentation_
 
 _Element catalogue_
 
+`Routing` is a state where the system is determining which the users request is interpreted and directed to the correct route handler.
+
+`Registering` is a state in which the system is entering a users data into the database.  
+
+`Retrieving` is a state in which the system is querying a user, or multiple users based on given criteria.
+
+`Error handling` is a state in which a predetermined error handler is resolving an error.  This includes determining what information will be returned, and potentially what information should be logged for debugging. 
+
+`Responding` is a state in which the system is preparing, and sending an HTTP response to the client.
+
 _Variability guide_
 
+See variability guide for AFD
+
 _Rationale_
+
+See rationale for AFD
 
 _Related Views_
 
