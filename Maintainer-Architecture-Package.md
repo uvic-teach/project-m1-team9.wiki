@@ -131,7 +131,7 @@ This is a simplified deployment strategy that hosts both the service and its dat
 
 #### Primary presentation
 
-![image](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_SM.drawio.png)
+![User Management AFD](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_AFD.drawio.png)
 
 #### Element catalog
 
@@ -166,6 +166,8 @@ This view describes the flow of the user management system recieving and respond
 ### User Management State View
 
 #### Primary presentation
+
+![image](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_SM.drawio.png)
 
 #### Element catalog
 
