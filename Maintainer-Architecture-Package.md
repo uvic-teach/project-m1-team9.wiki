@@ -249,7 +249,9 @@ TODO
 #### Context diagram
 TODO
 #### Variability guide
-TODO
+
+__Queue Length and Position__:  The amount of time polling is controlled by the ED's queue.  The amount of time for the activity to be completed is dependent on the size of the queue when the user/patient enters the queue.  Furthermore, the ED may decide to change the user's/patient's queue position if they determine their are other, higher priority patients.
+
 #### Rationale
 TODO
 #### Related views
