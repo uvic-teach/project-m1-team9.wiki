@@ -83,6 +83,37 @@ ___
 
 TODO: This section provides a rationale for the major design decisions embodied by the software architecture. It describes any design approaches applied to the software architecture, including the use of architectural styles or design patterns, when the scope of those approaches transcends any single architectural view. The section also provides a rationale for the selection of those approaches. It also describes any significant alternatives that were seriously considered and why they were ultimately rejected. The section describes any relevant COTS issues, including any associated trade studies.
 
+*Major Design Decisions*
+
+**Microservices Architecture:**
+
+- **Rationale:** This approach is chosen for its scalability and flexibility. It allows different teams to work independently on various services, speeding up development and facilitating easier updates and maintenance.
+
+- **Alternative Considered:** A traditional component and connector architecture was considered but rejected due to its lack of scalability and difficulty in maintenance as the system grows.
+
+**Cloud-Based Deployment:**
+
+- **Rationale:** Utilizing cloud services for deployment ensures scalability and high availability. It also allows for easier distribution of the infrastructure.
+
+- **Alternative Considered:** On-premises deployment was an option, but it was less favorable due to higher upfront costs and complexity in scaling.
+
+**Design Approaches and Patterns**
+
+**RESTful API Design:**
+
+- **Rationale:** Adopting RESTful principles for the API ensures simplicity, statelessness, and scalability, making the system more robust and easier to integrate with other services.
+
+**Django Development Framework**
+
+- **Rationale:** Chosen primarily for it's familiarity with some developers on the team it also provides several other for architecturally based benefits:
+
+    - Sensible default configuration for quick starting point.
+    - Django is proven in thje field for a reliable tactic in highly scalable projects.
+    - Mature and well established framework with a lot of community resources.
+    - Provides database abstraction to allow developers to work with Python objects instead of forming queries.
+    - Agnostic with regard to databse. We chose to use sqlite for our prototype, but we can easily swap to a more robust solution as the system is developed.
+    - Django follows the MVC Design Pattern which separates data handling, UI and business logic from one another to make it easier to evolve different aspects of the system separately.
+
 **Analysis Results**
 
 TODO: This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
