@@ -131,6 +131,8 @@ This is a simplified deployment strategy that hosts both the service and its dat
 
 #### Primary presentation
 
+![image](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M3/UserManage_SM.drawio.png)
+
 #### Element catalog
 
 `User` is an object that represents an entity in the user database table.  A user has fields:
