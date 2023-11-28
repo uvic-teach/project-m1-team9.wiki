@@ -32,6 +32,9 @@ _Element Catalog_
 
 _Variability Guide_
 
+- The emails.py program relies on a given "sender" Google email address to send out the email notifications; the exact sender email address is variable.
+- email_notification.py assumes a contract with the serviced ED's, such as the logic of their ED queues and the interface used to poll them. These methods are variable due to future scalability to EDs with non-standard queues.
+
 _Related Views_
 
 **Maps Service Deployment Diagram**
