@@ -29,7 +29,7 @@ _Related Views_
 
 _Primary Presentation_
 
-![Notifications Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/e38627063bc98119734fe5f2106759b27a75944f/Assets/M2/NotificationServiceAssets/Notifications_DD.drawio.png)
+![Notifications Deployment Diagram](https://github.com/uvic-teach/project-m1-team9/blob/dev/Assets/M2/NotificationServiceAssets/Notifications_DD.drawio.png)
 
 _Element Catalog_
 
@@ -41,7 +41,7 @@ _Element Catalog_
 
 `email_notification.py`: The python program which handles the logic of polling ED queue posisitions and determining when to send out the notification.
 
-`emails.py`: The python program which handles the actual delivery of email notifications.
+`send_emails.py`: The python program which handles the actual delivery of email notifications.
 
 _Variability Guide_
 
