@@ -49,9 +49,21 @@ _Primary presentation_
 
 _Element catalogue_
 
+`email_notification.py` is the python component which handles the logic of polling ED queue posisitions and determining when to send out the notification. It provides an interface for other microservices to enrol users into the notification system, accesses an interface given by the ED Load Microservice to determine the position of users within ED triage queues, as well as accesses an interface given by `send_emails.py` to inform said program an email notification is needed.
+
+`send_emails.py` is the component which handles the actual delivery of email notifications. It provides an interface to allow `email_notification.py` to tell it when email notifications are needed, as well as accesses an external interface provided by Google's GMail API.
+
+`Google Email` is the external component which handles the actual delivery of 
+
+`ED Load Microservice` is a component representing the Microservice which would communicate with multiple EDs and their triage queues. It does not appear in much documentation, as we decided it was out-of-scope for milestones 1-4 and could be assumed to work as expected. Here, it provides the interface `email_notification.py` uses to request information regarding the EDs.
+
 _Variability guide_
 
+- Because the ED Load Microservice is out of scope, our actual code implementation involved mocking our expected behaviour and results of the ED Load Microservice component (seen in [mock_queue.py](https://github.com/uvic-teach/project-m1-team9/blob/dev/ED-Notification/mock_queue.py)). As such, the actual logic of the ED Load Microservice is subject to change pending real implementation.
+
 _Rationale_
+
+Notifications are conceptually simple, and so to keep our code simple, we decided upon only two components, while also relying upon an out-of-scope component to further reduce complexity. Using Google's email service is also simple, requiring only a set of information (such as sender email, recipient email, contents, etc) to function.
 
 _Related Views_
 
