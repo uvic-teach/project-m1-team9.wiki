@@ -49,3 +49,11 @@ Questions revealing lacking documentation which directly hinders the Maintainers
 
 # Review Results
 TBD - subject to result of the review.
+
+
+***
+
+# Results of Team 10's Review
+As the review process was done in pairs, Team 10 reviewed our AD. Here is the result of their review:
+
+tbd
