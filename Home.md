@@ -12,7 +12,7 @@ This is our Wiki homepage. Follow the links below to see our progress!
 
 > [Milestone 4](https://github.com/uvic-teach/project-m1-team9/wiki/Milestone-4)
 
-Team 9
+Team 9 - Microservice Teams
 | User Management  |  Maps |  Notifications |
 |---|---|---|
 | Brendon Waters | Stephen Neale | Mac Larsen |
