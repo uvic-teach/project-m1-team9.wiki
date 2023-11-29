@@ -23,5 +23,5 @@ TODO: Update below:
 * **MacKenzie Larsen** - Notification sections in C&C view, Maintainer AP page
 * **Albert Gorenstein** - Notification sections in C&C view, Maintainer AP page
 * **Stephen Neale** - Module view page, website creation
-* **Josh Sheehan** - 
+* **Josh Sheehan** - ED mpa
 * **Robbie Thomlinson** - User management sections in C&C view and Allocation view
