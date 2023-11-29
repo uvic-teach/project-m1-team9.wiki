@@ -1,4 +1,4 @@
-**We are reviewing Team 10, and being reviewed by Team 11(?).**
+**We are reviewing Team 10, and being reviewed by Team 15.**
 
 
 We will be performing the Architecture Package review following the 6 Step Review Process:
@@ -51,9 +51,24 @@ Questions revealing lacking documentation which directly hinders the Maintainers
 ***
 
 # Review Results
-TBD - subject to result of the review.
+Scheduling System
+Q1 Maintainability
+- If the dependencies are not known that application cannot be run. Particularly if we don't know what framework they are using. Getting started should be documented in a README.
+- We don't know which database back-end they are using
+- How can we determine that a schedule is incorrect or inefficient. Requirements and specifications/constraints are needed.
 
+Q2
+- Codebase includes a README
+- C&C diagram to provide overview of system relationships
 
+Q3
+- Requirements that demonstrate that the scheduling algorithm is correct.
+- Dependencies are implied in codebase, but not in wiki.
+
+Q4
+TODO: PUT EXAMPLES HERE
+
+Q5.
 ***
 
 # Results of Team 10's Review
