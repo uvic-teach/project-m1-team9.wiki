@@ -13,11 +13,8 @@ This is our Wiki homepage. Follow the links below to see our progress!
 > [Milestone 4](https://github.com/uvic-teach/project-m1-team9/wiki/Milestone-4)
 
 Team 9
-
-* Brendon Waters
-* Brendan Wadey
-* Robbie Thomlinson
-* Albert Gorenstein
-* Mac Larsen
-* Josh Sheehan
-* Stephen Neale
+| User Management  |  Maps |  Notifications |
+|---|---|---|
+| Brendon Waters | Stephen Neale | Mac Larsen |
+| Robbie Thomlinson | Josh Sheehan | Albert Gorenstein |
+| ---  | --- | Brendan Wadey |
