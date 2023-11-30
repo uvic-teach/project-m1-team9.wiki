@@ -82,10 +82,13 @@ Q6.
 - Lack of deployment/allocation view for each micro-service
 - Missing requirements/constraints on each micro-service
 Q7.
-- Ultimately, despite a strong descriptive introduction to each microservice and the components, there is a lack of diagramming and technical description.
+- Ultimately, despite a strong descriptive introduction to each micro-service and the components, there is a lack of diagramming and technical description.
 Q8.
 -Lack of Allocation View in SAD
 Q9.
+-
+
+Listing dependencies between 3 micro-serice and their APIs.
 ***
 
 # Results of Team 10's Review
