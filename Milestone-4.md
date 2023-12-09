@@ -23,5 +23,5 @@ TODO: Update below:
 * **MacKenzie Larsen** - Notification sections in C&C view, Maintainer AP page
 * **Albert Gorenstein** - Notification sections in C&C view, Maintainer AP page
 * **Stephen Neale** - Module view page, website creation
-* **Josh Sheehan** - ED map system
+* **Josh Sheehan** - ED map system, Map popup & Marker implementation, 
 * **Robbie Thomlinson** - User management sections in C&C view and Allocation view
