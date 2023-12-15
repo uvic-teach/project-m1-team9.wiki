@@ -16,6 +16,10 @@ TODO: Specify the remaining implementation goals for this sprint and comment on 
 
 TODO: Update below:
 
+**User Management**
+
+    User Management did complete their goals as stated in M3 which was to implement basic token based authentication for service-to-service communication. Information regarding development contributions, testing and other information can be found in the README.
+
 # Contributions
 
 * **Brendon Waters** - Wiki setup and organization, snazzy new sidebar with proper nesting, Maintainer AP page
