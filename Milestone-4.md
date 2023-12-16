@@ -19,7 +19,7 @@ We will be performing the peer Architecture Package review with Team 10 and Team
 # Contributions
 
 * **Brendon Waters** - Wiki setup and organization, snazzy new sidebar with proper nesting, Maintainer AP page
-* **Brendan Wadey** - Review Plan page, Notification section in Allocation view
+* **Brendan Wadey** - Review Plan page, Notification section in Allocation view, Notification system hotfix & API creation
 * **MacKenzie Larsen** - Notification sections in C&C view, Maintainer AP page
 * **Albert Gorenstein** - Notification sections in C&C view, Maintainer AP page
 * **Stephen Neale** - Module view page, website creation
