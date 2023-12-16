@@ -18,11 +18,11 @@ A web-based user interface was developed for the Mr. ED project. This web page a
 
 **User Management**
 
-    User Management did complete their goals as stated in M3 which was to implement basic token based authentication for service-to-service communication. Information regarding development contributions, testing and other information can be found in the README.
+User Management did complete their goals as stated in M3 which was to implement basic token based authentication for service-to-service communication. Information regarding development contributions, testing and other information can be found in the README.
 
 **Notifications**
 
-    M4 progress involved fixing issues within the M3 implementation (such as sending duplicate emails, or infinitely looping until manually shut off), as well as creating a an API to access the microservice ("notif_startup.py").
+M4 progress involved fixing issues within the M3 implementation (such as sending duplicate emails, or infinitely looping until manually shut off), as well as creating a an API to access the microservice ("notif_startup.py").
 
 **Maps Service**
 
