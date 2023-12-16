@@ -12,6 +12,10 @@ We will be performing the peer Architecture Package review with Team 10 and Team
 
 **4. Contribution Summary**
 
+**Mr. ED**
+
+A web-based user interface was developed for the Mr. ED project. This web page acts as a bridge to connect all of our teams micro services. Visit its live deployment on Google Cloud [here](https://mr-ed-dot-extreme-lodge-401820.wl.r.appspot.com/mred/). More information can be found in the README in the MrED directory. 
+
 **User Management**
 
     User Management did complete their goals as stated in M3 which was to implement basic token based authentication for service-to-service communication. Information regarding development contributions, testing and other information can be found in the README.
@@ -19,6 +23,16 @@ We will be performing the peer Architecture Package review with Team 10 and Team
 **Notifications**
 
     M4 progress involved fixing issues within the M3 implementation (such as sending duplicate emails, or infinitely looping until manually shut off), as well as creating a an API to access the microservice ("notif_startup.py").
+
+**Maps Service**
+
+Maps completed all of its implementation goals since Milestone 3. Additionally, it has been integrated into the Mr. ED web page for user interaction. The user may interact with the maps micro service with the following steps:
+
+1. Visit the Mr. ED web page [here](https://mr-ed-dot-extreme-lodge-401820.wl.r.appspot.com/mred/).
+2. Click on "Find an ED".
+3. Select a location
+
+The user will then be directed to the maps micro service, with their starting location based off of the one they selected.
 
 # Contributions
 
