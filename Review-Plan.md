@@ -93,7 +93,9 @@ Q7.
 Q8.
 - Lack of Allocation View in SAD
 
-Listing dependencies between 3 micro-serice and their APIs.
+Q9.
+- Listing dependencies between 3 micro-serice and their APIs.
+
 ***
 
 # Results of Team 15's Review of Our Package
