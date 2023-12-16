@@ -16,6 +16,10 @@ We will be performing the peer Architecture Package review with Team 10 and Team
 
     User Management did complete their goals as stated in M3 which was to implement basic token based authentication for service-to-service communication. Information regarding development contributions, testing and other information can be found in the README.
 
+**Notifications**
+
+    M4 progress involved fixing issues within the M3 implementation (such as sending duplicate emails, or infinitely looping until manually shut off), as well as creating a an API to access the microservice ("notif_startup.py").
+
 # Contributions
 
 * **Brendon Waters** - Wiki setup and organization, snazzy new sidebar with proper nesting, Maintainer AP page
