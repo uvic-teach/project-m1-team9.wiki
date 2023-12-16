@@ -22,6 +22,7 @@ _Variability Guide_
 
 _Rationale_
 
+This is a simplified deployment strategy that hosts both the service and its database on the same server.  There is more optimized deployment strategies to choose that would provide improve quality attributes.  For example using a hot/warm database, and using caches to lessen server loads.
 
 _Related Views_
 
