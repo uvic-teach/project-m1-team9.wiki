@@ -52,41 +52,46 @@ Questions revealing lacking documentation which directly hinders the Maintainers
 
 # Review Results
 Scheduling System
+
 Q1.
 - If the dependencies are not known that application cannot be run. Particularly if we don't know what framework they are using. Getting started should be documented in a README.
 - We don't know which database back-end they are using
 - How can we determine that a schedule is incorrect or inefficient. Requirements and specifications/constraints are needed.
+
 Q2.
 - Codebase includes a README
 - C&C diagram to provide overview of system relationships
+
 Q3.
 - Requirements that demonstrate that the scheduling algorithm is correct.
 - Dependencies are implied in codebase, but not in wiki.
+
 Q4.
-TODO: PUT EXAMPLES HERE
 - Lack of accompanying description for C&C Diagram
 - Missing rationale regarding decisions made
 - No sub-view for each micro-service - lack of C&C diagram
 - Lack of deployment/allocation view for each micro-service
 - Missing requirements/constraints on each micro-service
+
 Q5.
 - Lack of accompanying description for C&C Diagram
 - Missing rationale regarding decisions made
 - No sub-view for each micro-service - lack of C&C diagram
 - Lack of deployment/allocation view for each micro-service
 - Missing requirements/constraints on each micro-service
+
 Q6.
 - Lack of accompanying description for C&C Diagram
 - Missing rationale regarding decisions made
 - No sub-view for each micro-service - lack of C&C diagram
 - Lack of deployment/allocation view for each micro-service
 - Missing requirements/constraints on each micro-service
+
 Q7.
 - Ultimately, despite a strong descriptive introduction to each micro-service and the components, there is a lack of diagramming and technical description.
+
 Q8.
--Lack of Allocation View in SAD
-Q9.
--
+- Lack of Allocation View in SAD
 
 Listing dependencies between 3 micro-serice and their APIs.
 ***
