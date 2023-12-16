@@ -91,7 +91,7 @@ Q9.
 Listing dependencies between 3 micro-serice and their APIs.
 ***
 
-# Results of Team 10's Review
+# Results of Team 15's Review of Our Package
 As the review process was done in pairs, Team 10 reviewed our AD. Here is the result of their review:
 
-tbd
+For their review, see [their wiki page.](https://github.com/uvic-teach/project-m1-team15/wiki/Review-Plan)
