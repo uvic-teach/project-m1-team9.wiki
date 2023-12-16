@@ -1,4 +1,4 @@
-We will be performing the peer Architecture Package review with Team 10.
+We will be performing the peer Architecture Package review with Team 10 and Team 15, in round-table fashion (as there were an odd number of teams present).
 
 # Milestone 4
 
