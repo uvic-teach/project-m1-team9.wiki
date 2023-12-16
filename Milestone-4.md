@@ -4,17 +4,13 @@ We will be performing the peer Architecture Package review with Team 10 and Team
 
 ## Tasks
 
-**1. Build architecture documentation package** 1/2 ✓
+**1. Build architecture documentation package** ✓
 
 **2. Plan and conduct the review of the architecture package** ✓
 
-**3. Finish the implementation of your system**
-
-TODO: Specify the remaining implementation goals for this sprint and comment on the completion or incompletion of these goals.
+**3. Finish the implementation of your system** ✓
 
 **4. Contribution Summary**
-
-TODO: Update below:
 
 **User Management**
 
