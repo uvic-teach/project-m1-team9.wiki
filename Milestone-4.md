@@ -40,6 +40,6 @@ The user will then be directed to the maps micro service, with their starting lo
 * **Brendan Wadey** - Review Plan page, Notification section in Allocation view, Notification system hotfix & API creation
 * **MacKenzie Larsen** - Notification sections in C&C view, Maintainer AP page
 * **Albert Gorenstein** - Notification sections in C&C view, Maintainer AP page
-* **Stephen Neale** - Module view page, website creation
+* **Stephen Neale** - Module view page, Mr. ED main website creation and UI development, location support for map service, Maps deployment, Mr. ED deployment, Maps integration with Mr. ED web page
 * **Josh Sheehan** - ED map system, Map popup & Marker implementation, 
 * **Robbie Thomlinson** - User management sections in C&C view and Allocation view
